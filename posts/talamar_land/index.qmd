@@ -1,0 +1,280 @@
+---
+title: "I made a country"
+subtitle: "One line on a map opens a dozen problems."
+date: "2026-11-29"
+description: "Meet Talamar, the island I invented to test a census on, and the weather that redrew my map."
+categories: [official statistics, census, Talamar]
+image: talamar_drawing.webp
+resources: [globe.css, globe.js, globe-data.js, talamar_drawing.webp]
+---
+
+<!-- 10_talamar_post, 2026-11-29. Figures made by make_rain_figures.py and make_place_figures.py.
+     Talamar glossary terms on first use are marked with a G comment. -->
+
+```{=html}
+<style>
+.viz figcaption { font-style:italic; color:var(--quiet); font-size:0.95rem; margin-top:0.6rem; }
+</style>
+```
+
+The last post ended with a promise: a country where I know the true answer for every single person, because I made the country up.
+
+Here is the country.
+
+The people come next time. Today it is only land, sea, weather and lines on a map.
+
+Why make one up at all? Because in a real country nobody holds the answer key. A register census can be wrong, and nobody can say by how much. In a country I built, I can.
+
+That was the plan, anyway. Building the land was meant to be the quick part.
+
+It was not.
+
+I thought I already knew that geography shapes a country. Every school atlas says so: rivers make cities, mountains make borders, deserts stay empty. What I did not know was how much. Not until I had to draw one.
+
+Every line on the map was a decision, and every decision came back later in ways I had not planned. Put the island alone in the ocean, and you have decided how people arrive. Raise mountains on one side, and you have decided where it rains, where it does not, and who ends up living out of the government's reach. One stroke of the pen opened a whole pile of problems, and every one of them was a problem I wanted to solve.
+
+That surprised me most. I set out to build a test bed for statistics, and along the way the country taught me more about governance and demographics than I expected.
+
+So this post is a tour of the land, one decision at a time, and of the problems each decision left behind. One of those decisions turned out not to be mine at all.
+
+## Where on Earth?
+
+Spin the globe. Talamar is not hard to find, because there is nothing else near it.
+
+<!-- fig:globe -->
+```{=html}
+<link rel="stylesheet" href="globe.css">
+<figure class="viz">
+<div id="talamar-globe"></div>
+<figcaption>Talamar, alone in the North Pacific. Switch the layers on one at a time.</figcaption>
+</figure>
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+<script src="globe-data.js"></script>
+<script src="globe.js"></script>
+```
+
+It sits in the open North Pacific, centred at 35°N, 142°W. The island of Hawaii is about 2,150 km to the south-west. San Francisco is about 1,800 km to the east.
+
+The island is about 28,400 km². A bit smaller than Belgium.
+
+I put it there on purpose. A made-up country placed next to a real one ends up borrowing that country's history, and people start reading the real one into it. In the middle of the ocean, Talamar has to stand on its own.
+
+Turn on the layers in order and you will see the rest of this post in miniature: a mountain range in the north-west, rain arriving from the south-west, a dry corner tucked behind the mountains, then the states, then the districts. Each layer is a decision. Each decision has a section below.
+
+## From a drawing to a map
+
+Talamar did not start on a computer. It started as a drawing.
+
+<!-- fig:drawing-map (made by make_place_figures.py) -->
+{{< include _fig_drawing_map.qmd >}}
+
+If the drawing looks rotated, it is. I drew it with west at the top, for no grander reason than the way my iPad was lying on the desk. Old map makers put east or south at the top for reasons of faith and empire. I did it by accident.
+
+Look at the compass, though. North is on the left. With west at the top it should be on the right, so the drawing is not only turned but mirrored. The map files follow the drawing's compass, which is why the map beside it lines up.
+
+The drawing also has neighbours, the white land around the edges. They went when I decided Talamar should be an island.
+
+Turning a drawing into a map that a computer can use took longer than the drawing. Every coastline had to become a shape with coordinates. Every region had to be cut into smaller regions that fit together with no gaps and no overlaps. The country got its own coordinate system, the Talamar Grid <!--G-->, which measures positions in metres from a point at the centre of the island. Real countries have national grids like this; Britain's is the Ordnance Survey National Grid.
+
+The coast and the borders on the map are the drawing, made precise. Nothing in them was moved to make the statistics easier. One thing on the drawing did move later, to make the world make sense. We will get to it.
+
+## One line, a dozen problems
+
+Here are the decisions, in the order I made them.
+
+### Put it alone in the ocean
+
+No neighbours means no land border. Nobody walks into Talamar. Everyone who arrives comes by sea or by air, and everyone who leaves goes the same way.
+
+That sounds like a gift for anyone trying to count a country. Every arrival and every departure passes through a port or the airport, so in principle somebody writes it down.
+
+In principle.
+
+::: {.callout-note .planted appearance="simple" icon=false}
+## Planted
+Every arrival and departure passes a port or the airport. What does that make easy to count, and what does it not?
+:::
+
+### Raise mountains in the north-west
+
+After the coast, the first thing I drew was a wall of mountains in the north-west: the Kethra range. It runs north to south for nearly a hundred kilometres, and its highest point is 2,776 m.
+
+A drawing has no heights, so I had to give it some. Every 250 m square of the island now has one.
+
+Height decides more than you would think. In January the air at sea level here averages about 15.6 °C. Air cools by roughly 6.5 °C for every 1,000 m you climb, so the freezing level sits at around 2,400 m. Above it, about 124 km² of Kethra holds snow through the winter. That is enough for a ski season in the mountains, six months away from the beach season on the coast.
+
+The mountains also give Talamar its water. The River Idrel rises on their eastern flank and runs south-east across the country to Lake Mirel, in Lowen.
+
+And they give it something less convenient: places that are hard to reach. Kethra's high valleys are home to tribes who govern themselves through autonomous highland councils <!-- kept clear of the backstory, which is still open -->. That was not a plot device. Once the mountains were in, it was hard to imagine it any other way.
+
+::: {.callout-note .planted appearance="simple" icon=false}
+## Planted
+A ski season in winter and a beach season in summer. When should census day fall?
+
+The highland valleys and their self-governing councils. Who is hardest to count up there, and who gets to decide how?
+:::
+
+### Let the weather have its say
+
+This is where the map pushed back.
+
+On my drawing, the north-east of the island was desert. The reasoning came straight from a school atlas. At 35°N the winds blow from the west. The mountains catch the rain. The land behind them dries out.
+
+Before trusting it, I checked it against real weather. Nobody has measured rain on Talamar, but plenty of people have measured the ocean where it sits. NASA's [POWER project](https://power.larc.nasa.gov/) publishes climate averages for any point on Earth. Over the 25 years from 2001 to 2025, the open sea at 35°N 142°W got about 730 mm of rain a year, and about 80% of it fell between October and March.
+
+Wet winters, dry summers. That part of the drawing held.
+
+The wind did not. For the wind I used a day-by-day reconstruction of past weather called a reanalysis (ERA5, through [Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api)), which stitches every available observation into one consistent record. It shows which way the wind blew on the days it rained. About 55% of the rain arrived on winds from the south and south-west, ahead of passing storms. Only about 15% came from the west.
+
+Then I gave the island a rain model. The heights, the wind and the ocean's rainfall go in. A rain map comes out.
+
+The rain shadow was real. It just was not where I had put the desert.
+
+<!-- fig:rain-toggle (made by make_rain_figures.py) -->
+{{< include _fig_rain_toggle.qmd >}}
+
+Rain arriving from the south-west leaves its shadow to the north-east of the mountains, right on top of the forest I had drawn there. My desert, further east, faces the gulf and the open sea, and it takes the storms head-on. It gets 650 to 850 mm a year, which grows woodland and forest.
+
+Even with the wind I had assumed, the shadow would only have reached the western edge of my desert. One mountain range in a corner cannot dry out a third of an island.
+
+Talamar has no desert at all. Its driest corner, just north-east of Kethra, gets 200 to 500 mm a year: dry scrub and grassland, with a small patch of steppe. The old city of Ishvar Wells sits at its edge. The River Idrel carries mountain rain straight through it, the way bigger rivers carry it through drier lands than this.
+
+So I had a choice: keep the drawing, or keep the weather.
+
+I kept the weather. The drawing stays as the first draft. The map follows the rain.
+
+::: {.callout-tip collapse="true"}
+## Under the hood: how the rain was made
+
+**The background is real.** NASA POWER gives monthly rainfall and temperature, averaged over 2001 to 2025, on a grid of points about 55 km apart around 35°N 142°W. There is no island in that data, only sea.
+
+**The mountains are modelled.** The island's effect comes from the linear theory of orographic rain (Smith and Barstad, 2004). Air pushed up a slope cools and its moisture condenses. The rain takes a quarter of an hour or so to form and fall, so it drifts downwind as it does. Air coming down the far side warms and dries out. Feed in a height map and a wind, and the theory gives back where the extra rain falls and where it is taken away.
+
+<!-- fig:rain-slice (made by make_rain_figures.py) -->
+{{< include _fig_rain_slice.qmd >}}
+
+**The wind is real.** For each month, the wind comes from the direction the rain came from on rainy days in the ERA5 record.
+
+**The strength is borrowed from Crete.** How strongly the mountains squeeze out rain depends on storm details nobody can observe for an island that does not exist. So I set it to match a real one. Crete lies at the same latitude, has mountains of about 2,450 m and gets its rain in winter, on mainly westerly winds. Its rainfall runs from [327 mm on the driest coasts to 2,161 mm in the White Mountains](https://digital.tudor-rose.co.uk/free-flow/files/assets/basic-html/page-284.html), against an island average of 934 mm. Talamar's rain now varies across the island in the same proportions. The amounts themselves still come from NASA.
+
+**What grows where follows the rain.** Desert and steppe are set by the usual Köppen rule, which compares rain with how warm it is. Above the treeline, at about 2,060 m, trees give way to grass and rock. Between steppe and forest, where the lines fall is my own judgement.
+
+**The heights are invented.** I built them from the drawing, so that every village sits in a valley and the river runs downhill all the way to the lake.
+:::
+
+::: {.callout-note .planted appearance="simple" icon=false}
+## Planted
+The dry country north-east of Kethra. Where does its water come from, and who can farm it?
+:::
+
+### Bury gold
+
+A country needs a living. I gave Talamar two: oil and gas offshore, and gold in the mountains.
+
+The offshore part is simple to draw. The gold is not. Gold is where the rock is, and the rock is far from any town. Mines need workers, and workers need somewhere to sleep.
+
+There is also a clue in the country's name. I will let you find it.
+
+::: {.callout-note .planted appearance="simple" icon=false}
+## Planted
+The gold is far from any town. Where do the people who mine it sleep, and where would a census say they live?
+:::
+
+### Draw a capital, and an old city
+
+The capital is Port Lowen, at the head of the gulf. It is an administrative city: ministries, courts, parliament. Its streets are laid out on a grid, and so are the towns of the south.
+
+Ishvar Wells is different. It is the old city, older than the grids, and its streets go where the old paths went. It grew up as an oasis on the River Idrel, at the edge of the dry country.
+
+On a grid, an address is easy. Block, street, number. In Ishvar Wells a lane may have no name, a house may have no number, and two people may describe the same door in two different ways.
+
+::: {.callout-note .planted appearance="simple" icon=false}
+## Planted
+On a grid, an address is a number. What is an address in Ishvar Wells?
+:::
+
+### Split it into six states
+
+Talamar is a federal republic of six states. I drew them by character, not by size:
+
+- **Kethra**, the mountains of the north-west: snow in winter, gold mines, highland valleys and the source of the river.
+- **Ishvar**, from the dry country behind the mountains to woodland further east, with the old city of Ishvar Wells.
+- **Orrath**, the woods and forests of the north-east, with one port.
+- **Marrith**, a forested peninsula on the north side of the gulf.
+- **Lowen**, the capital state: the lake, Port Lowen, and forested hills on a wealthy west coast.
+- **Tessar**, the planned southern coast, with Port Tessar. Parts of it are still being built.
+
+Here is the line that changed how I saw the map. In Talamar, as in many real federations, seats in parliament and federal money follow the census count. Each state gets its share according to how many people it has.
+
+So a state border does more than colour the map. It decides which state a person is counted in. And the count decides how many seats and how much money that state gets.
+
+::: {.callout-note .planted appearance="simple" icon=false}
+## Planted
+Seats and money follow the count. What happens if the count is wrong in one state, and not the others?
+:::
+
+### Number every plot
+
+The last decision was the smallest, and it took the longest.
+
+States are split into 23 districts <!--G-->. Districts are split into 180 sectors <!--G-->. Sectors are split into 11,857 blocks <!--G-->, each holding 35 to 100 plots. And there are 554,869 plots <!--G--> in all: every piece of land in the country, each with its own code.
+
+Talamar's own words, from the Talamar Grid to the thak, are collected in the [Talamar glossary](../../glossary/index.qmd).
+
+<!-- fig:zoom (made by make_place_figures.py) -->
+{{< include _fig_zoom.qmd >}}
+
+Read the code `F1-03-024-0026` from left to right: state `F` (Tessar), district `1` (Port Tessar), sector `03`, block `024`, plot `0026`. Every house, shop, mine camp and empty lot sits on a plot like this one.
+
+Why go so small? Because a country is mostly used in small pieces. A school is planned for a neighbourhood, not a state. The UN census recommendations treat the capacity to produce [small-area statistics](https://unstats.un.org/unsd/publication/SeriesM/Series_M67Rev4en.pdf) as one of the essential features of a census: figures for areas small enough to plan a school or a clinic around. In Talamar, the block is that small area.
+
+A plot code tells you where a building is. It does not tell you whether anyone is inside.
+
+::: {.callout-note .planted appearance="simple" icon=false}
+## Planted
+The wealthy forested coast of Lowen is full of fine houses. How many of them sit empty most of the year, and how would anyone know?
+:::
+
+## Talamar at a glance
+
+<!-- Almanac card: to be styled as a card. No population line, on purpose. -->
+
+| | |
+|---|---|
+| **Official name** | The Democratic Republic of Talamar |
+| **Name** | from *tala* and *mar* |
+| **Capital** | Port Lowen |
+| **Government** | Federal republic of six states |
+| **States** | Kethra, Ishvar, Orrath, Marrith, Lowen, Tessar |
+| **Area** | about 28,400 km² |
+| **Location** | North Pacific, centred 35°N, 142°W |
+| **National grid** | the Talamar Grid |
+| **Highest point** | 2,776 m, in the Kethra range |
+| **Currency** | the elthar (1 elthar = 100 thaks) |
+| **Climate** | wet winters, dry summers |
+| **Rainfall** | about 730 mm a year; up to 1,800 mm on Kethra's wettest slopes |
+| **Deserts** | none, despite my best efforts |
+| **Seasons** | ski season in the mountains in winter; beach season in summer |
+| **Economy** | offshore oil and gas; gold |
+| **Airport** | Port Lowen Airport (opened 1978) |
+| **Railway** | none, yet |
+
+## Still growing
+
+Talamar is not finished, and it is not meant to be.
+
+Today it has one small airport, Port Lowen Airport, opened in 1978, just outside the capital, with a single runway. It has no railway. Parts of the south are still being built.
+
+That will change. Real countries build things, and so will this one: maybe a bigger airport one day, maybe a railway. Where they go will be worked out properly when the time comes, and the map will change with them. Each census is a snapshot of the country on one day, and the country keeps moving between snapshots.
+
+The desert already taught me that. I drew it, the weather moved it, and the map changed. It will not be the last time.
+
+## A country with nobody in it
+
+So here it is. Mountains, rain, a desert that never was, gold, a capital, an old city, six states and more than half a million plots of land.
+
+And not a single person.
+
+Every section above ended with a question about people. Who arrives, where they sleep, what their address is, which state counts them, who farms the dry country. I could not answer any of them with a map. You need people for that.
+
+Next time: filling it with people.

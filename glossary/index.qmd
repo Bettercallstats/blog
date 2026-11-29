@@ -1,0 +1,45 @@
+---
+title: "Talamar glossary"
+description: "The words that belong to Talamar, the country I made up to test a census on."
+toc: false
+---
+
+Talamar is an invented country, so its words cannot be looked up anywhere else. They are collected here, in alphabetical order, each with a link to the post where it first appears. The list grows with every Talamar post.
+
+Terms from official statistics, like *register* or *usual residence*, are explained in the posts themselves, with a link to a proper source.
+
+Block
+: The small-area unit of Talamar: a group of 35 to 100 plots. There are 11,857 built blocks. Figures for areas this small are what a school or a clinic is planned around. First in [I made a country](../posts/talamar_land/index.qmd#number-every-plot).
+
+District
+: The second level of Talamar's geography, below the state. Six states hold 23 districts. First in [I made a country](../posts/talamar_land/index.qmd#number-every-plot).
+
+Dry country
+: The rain shadow north-east of the Kethra range, where 200 to 500 mm of rain falls a year. Talamar's driest corner, and the nearest it has to a desert. First in [I made a country](../posts/talamar_land/index.qmd#let-the-weather-have-its-say).
+
+Elthar
+: Talamar's currency. One elthar is 100 thaks. First in [I made a country](../posts/talamar_land/index.qmd#talamar-at-a-glance).
+
+Kethra range
+: The mountains of the north-west, running north to south for nearly 100 km. The highest point is 2,776 m, and the high ground holds snow in winter. First in [I made a country](../posts/talamar_land/index.qmd#raise-mountains-in-the-north-west).
+
+Plot
+: The smallest piece of land in Talamar, each with its own code. Every house, shop, mine camp and empty lot sits on one. There are 554,869 plots. First in [I made a country](../posts/talamar_land/index.qmd#number-every-plot).
+
+Plot code
+: The address of a plot, read from left to right: state letter and district number, sector, block, plot. `F1-03-024-0026` is plot 26 of block 24 of sector 3 of district 1 (Port Tessar) in state F (Tessar). First in [I made a country](../posts/talamar_land/index.qmd#number-every-plot).
+
+Sector
+: The level between district and block. Talamar has 180 sectors. First in [I made a country](../posts/talamar_land/index.qmd#number-every-plot).
+
+State
+: Talamar is a federal republic of six states: Kethra, Ishvar, Orrath, Marrith, Lowen and Tessar. Seats in parliament and federal money follow each state's census count. First in [I made a country](../posts/talamar_land/index.qmd#split-it-into-six-states).
+
+Talamar
+: Officially the Democratic Republic of Talamar. An invented island country of about 28,400 km² in the open North Pacific, centred at 35°N, 142°W. The name comes from *tala* and *mar*. First in [I made a country](../posts/talamar_land/index.qmd).
+
+Talamar Grid
+: Talamar's national coordinate system. It measures positions in metres from a point at the centre of the island (a Transverse Mercator projection on WGS 84). First in [I made a country](../posts/talamar_land/index.qmd#from-a-drawing-to-a-map).
+
+Thak
+: One hundredth of an elthar. First in [I made a country](../posts/talamar_land/index.qmd#talamar-at-a-glance).

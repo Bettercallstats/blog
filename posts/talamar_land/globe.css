@@ -1,0 +1,50 @@
+.tg { margin: 2.2rem 0 1.4rem; --tg-sea: color-mix(in srgb, var(--accent) 9%, var(--paper));
+  --tg-land: color-mix(in srgb, var(--quiet) 32%, var(--paper)); --tg-isle: color-mix(in srgb, var(--ink) 5%, var(--paper));
+  --tg-range: #CFC6B8; --tg-alpine: #FBFBFA; --tg-steppe: #DFC27D; --tg-scrub: #ECE4C2; --tg-wood: #A9D69A;
+  --tg-forest: #5DAE6B; --tg-water: #4F8FD0; }
+body.quarto-dark .tg { --tg-isle: color-mix(in srgb, var(--ink) 16%, var(--paper)); --tg-range: #5E5850; --tg-alpine: #C9D2DC;
+  --tg-steppe: #8A7543; --tg-scrub: #6E6A4C; --tg-wood: #55804D; --tg-forest: #22482B; --tg-water: #5E98DA; }
+.tg svg { width: 100%; height: auto; display: block; touch-action: none; cursor: grab;
+  font-family: "Bricolage Grotesque", system-ui, sans-serif; }
+.tg svg:active { cursor: grabbing; }
+.tg-steps { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.6rem; }
+.tg-steps button { font: inherit; font-size: 0.82rem; line-height: 1.2; padding: 0.32rem 0.75rem; border-radius: 999px;
+  border: 1px solid var(--rule); background: transparent; color: var(--ink); cursor: pointer; }
+.tg-steps button span { color: var(--quiet); font-variant-numeric: tabular-nums; }
+.tg-steps button:hover { border-color: var(--quiet); }
+.tg-steps button.on { background: color-mix(in srgb, var(--mark) 32%, transparent); border-color: var(--mark); }
+.tg-note { font-size: 0.95rem; color: var(--quiet); min-height: 2.9em; margin: 0.6rem 0 0; }
+.tg-ocean { fill: var(--tg-sea); }
+.tg-rim { fill: none; stroke: var(--rule); stroke-width: 1; }
+.tg-grat { fill: none; stroke: var(--rule); stroke-width: 0.6; }
+.tg-land { fill: var(--tg-land); }
+.tg-coast { fill: var(--tg-isle); }
+.tg-coastline { fill: none; stroke: var(--ink); stroke-width: 1.4; stroke-linejoin: round; }
+.tg-range { fill: var(--tg-range); }
+.tg-lc1 { fill: var(--tg-steppe); }   /* desert: none on Talamar, kept for completeness */
+.tg-lc2 { fill: var(--tg-steppe); }
+.tg-lc3 { fill: var(--tg-scrub); }
+.tg-lc4 { fill: var(--tg-wood); }
+.tg-lc5 { fill: var(--tg-forest); }
+.tg-lc6 { fill: var(--tg-alpine); stroke: var(--quiet); stroke-width: 0.5; stroke-opacity: 0.6; }
+.tg-lake { fill: var(--tg-water); }
+.tg-river { fill: none; stroke: var(--tg-water); stroke-width: 2; stroke-linecap: round; }
+.tg-state { fill: none; stroke: var(--ink); stroke-width: 1.6; stroke-linejoin: round; }
+.tg-district { fill: none; stroke: var(--ink); stroke-width: 0.8; stroke-opacity: 0.55; stroke-dasharray: 3 2.5; stroke-linejoin: round; }
+.tg-wind { fill: none; stroke: var(--accent); stroke-width: 2; }
+.tg-arrowhead { fill: var(--accent); }
+.tg-dist { fill: none; stroke: var(--quiet); stroke-width: 1.2; stroke-dasharray: 4 4; }
+.tg-realdot { fill: var(--quiet); }
+.tg-lab { fill: var(--ink); font-size: 13px; paint-order: stroke; stroke: var(--paper); stroke-width: 3.5px; stroke-linejoin: round; }
+.tg-small { font-size: 11.5px; }
+.tg-strong { font-weight: 600; }
+.tg-italic { font-style: italic; }
+.tg-accent { fill: var(--accent); }
+.tg-state-lab { font-size: 12.5px; font-weight: 700; letter-spacing: 0.08em; fill: var(--quiet); }
+.tg-capital { fill: var(--ink); stroke: var(--paper); stroke-width: 1.5; }
+.tg-city { fill: var(--paper); stroke: var(--ink); stroke-width: 1.8; }
+.tg-dot { fill: var(--mark); stroke: var(--ink); stroke-width: 1.2; }
+.tg-pulse { fill: none; stroke: var(--mark); stroke-width: 2; animation: tg-pulse 2.2s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes tg-pulse { from { transform: scale(1); opacity: 0.9; } to { transform: scale(3.2); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .tg-pulse { animation: none; } }
+.tg-key-edge { stroke: var(--quiet); stroke-width: 0.5; stroke-opacity: 0.6; }
