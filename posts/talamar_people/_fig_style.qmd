@@ -24,6 +24,21 @@ body.quarto-dark .pf { --pf-p: #5FC4A0; --pf-s: #E0995F; --pf-u: #7FA8E0; --pf-i
 .pf-come.pf-p { fill: var(--pf-p); } .pf-come.pf-s { fill: var(--pf-s); }
 .pf-come.pf-u { fill: var(--pf-u); } .pf-come.pf-i { fill: var(--pf-i); }
 .pf-stay { opacity: 0.35; }
+.pf-r { cursor: pointer; outline: none; }
+.pf-shut { stroke: var(--ink); stroke-width: 2.2; }
+.pf-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 0.7rem; }
+.pf-card { position: relative; border: 1px solid var(--rule); border-top: 4px solid var(--pf-i); border-radius: 4px; padding: 0.7rem 0.8rem 0.6rem; font-size: 0.9rem; }
+.pf-card h4 { margin: 0 0 0.1rem; font-size: 1.05rem; }
+.pf-card p { margin: 0 0 0.35rem; line-height: 1.4; }
+.pf-cy { color: var(--quiet); font-size: 0.82rem; }
+.pf-cw { color: var(--ink); }
+.pf-cn { position: absolute; top: 0.5rem; right: 0.7rem; color: var(--quiet); font-size: 0.8rem; }
+.pf-hit { fill: transparent; }
+.pf-r:hover .pf-hit, .pf-r:focus-visible .pf-hit { fill: color-mix(in srgb, var(--mark) 10%, transparent); }
+.pf-r.on .pf-hit { fill: color-mix(in srgb, var(--mark) 22%, transparent); }
+.pf-story { min-height: 5.6em; margin: 0.4rem 0 0; padding: 0.6rem 0.9rem; border-left: 3px solid var(--mark);
+  background: color-mix(in srgb, var(--mark) 7%, transparent); font-size: 0.95rem; }
+.pf-story p { margin: 0 0 0.2rem; } .pf-st { font-weight: 600; } .pf-sw, .pf-ss { color: var(--ink); }
 .pf-stay.pf-p { fill: var(--pf-p); } .pf-stay.pf-s { fill: var(--pf-s); }
 .pf-stay.pf-u { fill: var(--pf-u); } .pf-stay.pf-i { fill: var(--pf-i); }
 </style>

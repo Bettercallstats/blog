@@ -8,8 +8,9 @@ draft: true
 ---
 
 <!-- Post 3 writing thread, 2026-12-08. Storyline: claude/09_blog_plan.md, "Post 3 storyline".
-     Figures made by make_people_figures.py (galleon map, layers timeline).
-     No population numbers in this post, on purpose: they come in post 4.
+     Shortened and illustrated 2026-12-08: the layers timeline is interactive (tap a row for its story);
+     the gates and the eras after 1965 are figures. Figures made by make_people_figures.py.
+     No population numbers in this post, on purpose.
      Talamar glossary terms on first use are marked with a G comment. -->
 
 {{< include _fig_style.qmd >}}
@@ -22,226 +23,126 @@ That sounds easy. I could pick a number, two million, three million, and spread 
 
 But a number of people is not a pile. It is a mosaic.
 
-Every person in it is there because somebody, at some point, decided to come, or decided to stay, or was not allowed to leave, or was not allowed in. Their language, their religion, the town they live in, whether they can vote: most of that was settled long before they were born. People are not just numbers. Behind every number is a history.
+Every person in it is there because somebody decided to come, or to stay, or was not allowed to leave, or was not allowed in. Their language, their religion, the town they live in, whether they can vote: most of that was settled long before they were born. People are not just numbers. Behind every number is a history.
 
-The last post left questions on the map, too. Who lives in the highland valleys, and why do they govern themselves? Why is Ishvar Wells a tangle of lanes when every other town is a grid? Where do the miners sleep? None of them has an answer in geography. Every one of them has an answer in history.
+So before Talamar gets a single number, it gets a past.
 
-So before Talamar gets a single number, it gets a past. This post is that past, told through the people who arrived: who they were, why they came, and what each wave left behind.
-
-There will be no population figures today. Those come later, and they will come out of this history, not the other way round.
-
-## Who settles an island in the middle of nowhere?
-
-I did not want to make this up from nothing. Talamar is invented, but I wanted every step of its history to be something real islands have actually done.
-
-So I went looking at remote islands, and two patterns kept turning up.
-
-The first: **islands settled early, by voyagers, keep one main origin.** Polynesians crossed the Pacific in canoes carrying [perhaps 30 to 200 people](https://www.smithsonianmag.com/science-nature/genetic-study-maps-when-and-how-polynesians-settled-the-pacific-islands-180978733/) at a time, and each small group founded a whole island. Iceland was settled by Norse farmers with a real Gaelic strand mixed in, and it stayed mostly one people for a thousand years.
-
-The second: **islands that get an export economy become plural, and the rulers decide who comes.** Sugar, phosphate or factories need more hands than the island has. The hands come from wherever the people in charge can recruit them. Hawaii's sugar planters brought in Chinese, then Portuguese, then Japanese, then Filipino workers, often on purpose to keep any one group from getting too strong. Mauritius had no one living on it at all before the Dutch and the French; almost everyone there today descends from someone brought or drawn in by its plantations.
-
-The lesson that changed how I worked: *the map does not decide where people come from. The rulers' networks do.* Before I could say who lives in Talamar, I had to decide who ruled it, and when.
-
-Talamar ended up with both patterns. One old people in the mountains. Many newer ones everywhere else.
-
-Last time, the map pushed back. This time, history did. Several times below I wanted Talamar to do something, checked whether a real island ever had, and changed my mind.
+Here it is, all of it, on one chart. Tap any row for its story. The rest of this post walks through it.
 
 <!-- fig:layers (made by make_people_figures.py) -->
 {{< include _fig_layers.qmd >}}
 
-## The voyagers
+## History pushes back
 
-The first people arrived by canoe, around the year 1200.
+I did not want to make this up from nothing. Talamar is invented, but I wanted every step of its history to be something real islands have done.
 
-They were Polynesians, from the same great push across the Pacific that reached Hawaii at about the same time. Hawaii is the nearest Polynesian land to Talamar, about 2,150 km to the south-west. That is a very long way in an open canoe. It is also shorter than the voyages that reached New Zealand and Easter Island.
+Two patterns kept turning up. **Islands settled early, by voyagers, keep one main origin.** Polynesian canoes carried [perhaps 30 to 200 people](https://www.smithsonianmag.com/science-nature/genetic-study-maps-when-and-how-polynesians-settled-the-pacific-islands-180978733/) at a time, and each small group founded a whole island. **Islands that get an export economy become plural.** Sugar, phosphate or factories need more hands than the island has, and the hands come from wherever the rulers can recruit them.
 
-So it is a stretch, but an honest one. People who could find Easter Island could find a big island with snow on its mountains.
+That second pattern changed how I worked. The map does not decide where people come from. The rulers' networks do. So before I could say who lives in Talamar, I had to decide who ruled it, and when.
 
-They settled the coasts and the valleys. For more than three centuries, they were the only people on Talamar.
+Talamar ended up with both patterns: one old people in the mountains, many newer ones everywhere else. Last time the map pushed back on my drawing. This time history did, again and again.
 
-## The galleons
+## The voyagers and the galleons
+
+The first people arrived by canoe, around 1200. They were Polynesians, from the same push across the Pacific that reached Hawaii, the nearest Polynesian land, about 2,150 km away. A long way in an open canoe, but shorter than the voyages that found New Zealand and Easter Island.
 
 Then Spain came, and not because anyone was looking for Talamar.
 
-From 1565 to 1815, Spanish ships called the Manila galleons sailed every year between Manila, in the Philippines, and Acapulco, in Mexico. They carried silver to Asia and silk, porcelain and spices back. Going west was easy: the trade winds blew them across in two or three months.
-
-[Coming home was the hard part.](https://en.wikipedia.org/wiki/Manila_galleon) The galleons had to climb far to the north, past Japan, ride a strong current called the Kuroshio, and then cross the whole ocean on the westerly winds before turning south along the coast of California. The voyage often took five or six months. Crews died of scurvy on the way.
-
-Look at where that route crosses the ocean.
+From 1565 to 1815, the [Manila galleons](https://en.wikipedia.org/wiki/Manila_galleon) sailed every year between Manila and Acapulco. Going out to Asia was easy. Coming home meant climbing far north, past Japan, and crossing the whole ocean on the westerly winds. It often took five or six months, and scurvy killed crews on the way.
 
 <!-- fig:galleons (made by make_people_figures.py) -->
 {{< include _fig_galleons.qmd >}}
 
-Talamar sits right on it. After four months at sea, with sick crews and rotten water, a big green island with rivers is worth a great deal. Spain really did go looking for exactly this kind of place: in 1602 it sent an expedition up the California coast to find harbours where the galleons could rest. On Talamar, it found one.
+Talamar sits right on that road home. A big green island with rivers, four months out from Manila, is worth a great deal. So Spain made it a supply station, and Ishvar Wells <!--G--> grew up as the colonial town. Its crooked lanes, the ones I could not give a proper address in the last post, are older than any grid.
 
-So Talamar became a supply station: water, food, timber, a place to bury the dead and repair the ships. Ishvar Wells <!--G--> grew up as the colonial town, by the river at the edge of the dry country. Its crooked streets, the ones I could not give a proper address to in the last post, are older than any grid.
-
-The people who settled the coast came from both ends of the galleon route. Spaniards and Mexicans from one end. Filipinos and Chinese from Manila at the other, because the galleons were crewed and supplied from there. Over two centuries they married each other and became one people: Catholic, Spanish-speaking, a creole coast that belonged fully to neither end of the route.
-
-That is the founding layer of Talamar's coast. It is not Spanish, and it is not Asian. It is a mix that only exists because ships needed to stop somewhere.
+The settlers came from both ends of the route: Spaniards and Mexicans from one, Filipinos and Chinese from Manila at the other. Over two centuries they married into one people, Catholic and Spanish-speaking. A creole coast that belongs fully to neither end of the route, and exists only because ships needed to stop somewhere.
 
 ## The mountains
 
-The galleons brought something else ashore: disease.
+The galleons also brought disease. Smallpox and measles emptied the coastal villages, and the Polynesians who survived went up into the valleys of the north-west, where the Spanish rarely followed.
 
-It is the oldest and saddest pattern in the Pacific. Smallpox, measles and influenza reached people who had never met them, and the coastal villages emptied. The Polynesians who survived went up, into the valleys of the north-west, where the Spanish rarely followed.
+They were never fully conquered. Spain claimed the whole island; in practice its rule ended where the slopes began.
 
-They were never fully conquered. Spain claimed the whole island. In practice its rule ended where the slopes began. The same thing happened to the Apache in the deserts of northern Mexico, who outlasted Spain, then Mexico, then held out for decades against the United States.
+The mountains are called Kethra on every map. That is the Spanish name. The people who live there have their own name for their land, and you will hear it later in this series.
 
-The mountains have a name on every map: Kethra. That is the Spanish name. The people who live there have their own name for their land. You will hear it later in this series, when the time is right.
-
-In the last post I gave Kethra's valleys "autonomous highland councils" <!--G--> and did not explain why. Now there is a reason. The councils are what is left of a frontier that was never closed. Three governments in a row claimed those valleys, and none of them ever really ran them.
+In the last post I gave Kethra's valleys their own "autonomous highland councils" <!--G--> without saying why. Now there is a reason. The councils are what is left of a frontier that was never closed.
 
 ::: {.callout-note .planted appearance="simple" icon=false}
 ## Planted
 The highlands were never conquered, and none of the governments that claimed them ever really knew them. What does a country do with a part of itself it has never been able to see?
 :::
 
-## Three flags
-
-Talamar changed hands without a shot being fired on it.
-
-In 1821 Mexico won its independence from Spain, and Talamar, governed from the Californias, went with it. In 1848, at the end of the Mexican–American War, Mexico gave up Alta California to the United States, and Talamar went with that too. It never chose any of these flags. It was a line in other people's treaties.
-
-Under the United States it stayed a territory, far from Washington and not very interesting to it. Even the Second World War mostly passed it by. Talamar lies well north of where the fighting was, and it got a small garrison and little else.
-
-But American rule mattered enormously in another way. It decided who could come.
-
 ## The gates
 
-For the next century, the people who arrived on Talamar were chosen by laws written in Washington. Each law opened a gate for one people, and a later law shut it.
+Talamar changed hands twice without a shot fired on it. In 1821 it went to Mexico with the Californias. In 1848, at the end of the Mexican–American War, it went to the United States with Alta California. It chose none of these flags.
 
-The first to come were **Chinese** workers, in the years after 1848, for the small gold finds and the roads. In 1882 the [Chinese Exclusion Act](https://en.wikipedia.org/wiki/Chinese_Exclusion_Act) shut the gate. Those already on the island stayed.
+American rule mattered in one big way: it decided who could come. For the next century, laws written in Washington opened a gate for one people at a time, and later laws shut it.
 
-Then came **Portuguese** families from Madeira and the Azores, from 1878. They came as whole families, often planning to stay, which made them unusual among labour migrants. Hawaii [recruited them in the same years](https://en.wikipedia.org/wiki/Portuguese_immigration_to_Hawaii) for the same reasons. Catholic, farming people, they blended into the Spanish-speaking coast more easily than anyone else.
+<!-- fig:gates (made by make_people_figures.py) -->
+{{< include _fig_gates.qmd >}}
 
-Then the **Japanese**, from 1885, as farmers and fishermen. In 1907 the [Gentlemen's Agreement](https://www.britannica.com/event/Gentlemens-Agreement) stopped Japanese labourers from coming but still let wives join their husbands. So for years, Japanese women arrived as "picture brides", married by photograph to men they had never met. In 1924 a new immigration law shut that gate too.
+Chinese workers came for the small gold finds and the roads, until the [Chinese Exclusion Act](https://en.wikipedia.org/wiki/Chinese_Exclusion_Act). Portuguese families came from Madeira and the Azores, just as [they did to Hawaii](https://en.wikipedia.org/wiki/Portuguese_immigration_to_Hawaii), and blended into the Catholic coast. Japanese farmers and fishermen came until the [Gentlemen's Agreement](https://www.britannica.com/event/Gentlemens-Agreement) let in only wives, "picture brides" married by photograph, and then the 1924 law shut even that. Filipinos came freely as US nationals, until the [Tydings–McDuffie Act](https://immigrationhistory.org/item/tydings-mcduffie-act/) made them foreigners overnight, with a quota of fifty a year. Fifty from the whole country.
 
-Then **Filipinos**. After 1898 the Philippines belonged to the United States, so Filipinos were US nationals and could move freely. They came from 1906 in large numbers, until the [Tydings–McDuffie Act of 1934](https://immigrationhistory.org/item/tydings-mcduffie-act/) made them foreigners overnight, with a quota of fifty a year. Not fifty from each village. Fifty from the whole country.
+Talamar is too far north for sugar. Its climate is California's, so they worked vineyards, citrus orchards, fishing boats and canneries. And each time a gate shut, the people already inside stopped thinking about going home and put down roots.
 
-Talamar is at 35°N, too far north for sugar. Its climate is California's, so these people worked vineyards, orchards of citrus, fishing boats and canneries. Each group arrived during its own window, and when the window shut, it was too late to bring anyone else. So they stopped thinking of going home and put down roots.
+If this reminds you of Hawaii, it should: the same laws applied to both. It is the most borrowed part of Talamar's story.
 
-If this list reminds you of Hawaii, it should. The same laws applied to both. Talamar's mix differs in what it is built on (a Spanish-speaking creole coast, not a Hawaiian kingdom) and in what came after it. Still, it was the history I found least comfortable to write, because it is the most borrowed.
-
-By 1934 the gates were nearly all shut. For the next thirty years, almost nobody new came, apart from a few American servicemen and the wives some of them married.
-
-Look at what all this adds up to. For a hundred years, Talamar's population was shaped by immigration laws that its own people had no say in.
-
-Remember that. It comes back.
+For a hundred years, then, Talamar's people were chosen by immigration laws its own people had no say in. Remember that.
 
 ## The people of 1965
 
-In 1965, Talamar became independent.
+In 1965 Talamar became independent. Not after a war: the United States simply let it go, because a remote island of farms and fishing cost more to run than it returned. Washington kept a small base, and said goodbye.
 
-Not after a war. The United States simply let it go. A remote island with some farms, some fishing and a little gold cost more to govern than it returned. Washington kept a small base and a defence treaty, as it did with the Philippines after 1946, and said goodbye.
+The new constitution did something simple and generous. **Everyone then living on the island became a citizen.** The highlanders, the creole coast, the Chinese, Portuguese, Japanese and Filipino families, the Americans who stayed. All of them, on the same day, under the same rule.
 
-The new constitution did something simple and generous. **Everyone then living on the island became a citizen.** The highland Polynesians, the creole coast, the Chinese, Portuguese, Japanese and Filipino families, the Americans who chose to stay. All of them, on the same day, under the same rule.
+## Gold, oil and the people who built it
 
-::: {.callout-note .planted appearance="simple" icon=false}
-## Planted
-In 1965, being a citizen meant being here. What happens to a country when that rule changes, and to the people who arrive the day after?
-:::
+Two years later, prospectors found a lot of gold in Kethra. Real countries have had that luck: [Botswana](https://en.wikipedia.org/wiki/Orapa_diamond_mine) found diamonds a year after its independence. Talamar's gold has a reason to be there, too. The island is not a volcano but a sliver of old continent, like the sunken one under New Zealand, and old continental rock is where gold is found. The gold money paid for the search that found oil and gas offshore.
 
-## The gold diggers
+After that, things moved fast. Here is the next forty years in six steps.
 
-Two years after independence, prospectors found gold in Kethra. Not the small finds of the American years. A lot of it.
+<!-- fig:eras (made by make_people_figures.py) -->
+{{< include _fig_eras.qmd >}}
 
-Real countries have had this kind of luck. [Botswana](https://en.wikipedia.org/wiki/Orapa_diamond_mine) became independent in 1966, as one of the poorest countries on Earth. A year later, geologists found diamonds at Orapa, and the country's story changed.
-
-Talamar's gold has a geological reason to be there. The island is not a volcano poking out of the sea, like Hawaii. It is a sliver of old continent that broke away and drifted, like the largely sunken continent under New Zealand. Old continental rock is where gold is found. New Zealand had its own gold rush in the 1860s.
-
-Gold mines need people, and Talamar did not have enough. The miners came from across the Pacific, mainly from Tonga and Samoa. In those years New Zealand was drawing in Pacific Island workers on short schemes, and the networks already existed.
-
-So Polynesian miners came to work in Kethra, below the valleys of the Polynesian highlanders. Cousins in culture, strangers in law: one group were citizens of Talamar, the other were guests on a work permit. They lived in camps near the mines, far from any town.
-
-That answers part of a question from the last post: who are the miners, and where do they sleep? It does not answer the harder part. Where do they *live*: in the camp where they spend most nights, or in the home on another island where their money goes?
-
-## The builders
-
-The gold paid for something bigger. Gold money funded the search for other minerals, and in the 1970s the search found oil and gas under the sea floor, in the old basins of rock beside the island. New Zealand, again, does the same: it pumps gas from an offshore basin called Taranaki.
-
-American oil companies were already there, close to the old base and well placed to win the leases. Talamar did what many oil states did in the 1970s, but halfway: the state bought a majority stake through a national oil company, and the American companies stayed on as partners.
-
-Here is the thing about oil. It makes a country rich, but it employs very few people. A platform at sea runs with a small crew. The jobs come from what the money pays for: ports, roads, housing, offices, a new airport at Port Lowen in 1978. And Talamar, with a small population, could not build all that itself.
-
-So the builders came. **Koreans** first: in the same years, Korean construction companies [were winning contracts to build roads, ports, airports and housing](https://www.csmonitor.com/1981/0317/031747.html) across the Middle East, and they brought their own workers with them. And **Filipinos**: in 1974 the Philippines wrote overseas work into its labour code, and the next year it began sending workers abroad in large numbers. A few Spanish-speaking Latin Americans came too, through the language and the old ties of the galleon coast. Americans came as engineers and managers with the oil partners.
+The thing to know about oil is that it makes a country rich but employs very few people. The jobs come from what the money buys: ports, roads, housing, a free zone, a new airport. A small country cannot build all that itself, so the builders came from abroad: Korean contractors [who were building the same things across the Middle East](https://www.csmonitor.com/1981/0317/031747.html), and Filipinos, whose government had just started sending workers overseas.
 
 And then, around 1980, Talamar closed its door.
 
-A new nationality law said that citizenship would no longer come from being here. Newcomers could still become citizens, on paper, after living in Talamar for many years. But work permits were short and tied to one employer. Change employer, or leave for a few months, and the clock started again. Very few ever reached the end of it.
+## The door
 
-The people who were here in 1965, and their children, were citizens. Almost everyone who came after was not, however long they stayed.
+A new nationality law said citizenship would no longer come from being here. On paper, newcomers could still become citizens after many years. But work permits were short and tied to one employer. Change jobs, or leave for a few months, and the clock started again. Very few ever reached the end of it.
 
-Remember the gates? For a century, Talamar's people were chosen by other governments' immigration laws. As soon as it had money of its own, Talamar wrote one too. I did not plan that symmetry. It came out of following what real oil states did, and when I saw it, I sat back for a while.
+The people of 1965 and their children were citizens. Almost everyone who came after was not, however long they stayed.
 
-I am not going to tell you whether that law was right. That is not what this series is for. But notice what it did: it turned *years of residence* into the thing that decides who belongs. A country that still calls itself the Democratic Republic of Talamar now had a lot of people living in it who could not vote.
+For a century, other governments' laws decided who could live on Talamar. As soon as it had money of its own, Talamar wrote one too. I did not plan that mirror. It came out of following what real oil states did, and when I saw it, I sat back for a while.
+
+I am not going to tell you whether the law was right. That is not what this series is for. But notice what it did: it made *years of residence* the thing that decides who belongs. A country that calls itself the Democratic Republic of Talamar now had a lot of people living in it who could not vote.
 
 ::: {.callout-note .planted appearance="simple" icon=false}
 ## Planted
 How many years must someone live in Talamar before they count? And who gets to answer that question?
 :::
 
-## The crash
-
-In 1986 the price of oil fell from about $30 a barrel to about $10, in a few months.
-
-Projects were cancelled. Pay was cut. In Talamar, as in the oil states of the Gulf, people expected the foreign workers to leave in great numbers.
-
-Mostly they did not. A worse job in Talamar was still a better job than the one at home. What changed was *who* kept coming. The Koreans, whose own country was growing rich, went home over the following years. Cheaper workers from Bangladesh, Sri Lanka, Nepal and Indonesia took their places. In the Gulf this is called replacement migration, and it happened there too.
-
-## The sewing machines
-
-Before the crash, in the boom years, Talamar had built a port and a free trade zone at Oruun <!--G-->, on the south coast. Dubai was doing the same thing at Jebel Ali at around the same time: a port, a law, and space for foreign firms to set up with low taxes and few rules.
-
-For years nothing much happened. Then, in the late 1980s, the factories came. Assembly lines, and above all clothing. Rows and rows of sewing machines.
-
-There is a real fork in the road here. Mauritius built a free zone in the same era, and its factories hired Mauritian women, by the tens of thousands. Talamar could not do that. It did not have enough people of its own. So it went the other way, the way of [Saipan](https://www.gmanetwork.com/news/news/content/158764/death-of-saipan-s-garment-industry-shatters-pinoys-dreams/story/), a small Pacific island whose garment factories imported nearly their entire workforce, mostly Chinese and Filipino women.
-
-So the women came to Oruun, from China and from South Asia, to sew. For the first time in Talamar's migration story, many of the newcomers were women, and they came alone, with no family, to live in dormitories near the zone.
-
-A Saipan, not a Mauritius. The same industry, two different countries, depending on who was there to do the work.
-
 ## The ones who left
 
-The factories were never really there because Talamar was a good place to sew clothes. They were there because of trade rules. For decades, rich countries limited how much clothing each poor country could sell them. A factory in a small place with an unused quota could sell where a factory in China could not.
+The garment factories of the Oruun free zone <!--G--> are the clearest case of people arriving for a reason that was never about Talamar.
 
-In 2005 those quotas ended. Saipan's factories [closed one after another](https://www.rnz.co.nz/international/pacific-news/181253/last-three-remaining-garment-manufacturers-in-cnmi-to-close), and by 2009 the last one was gone. Oruun's went the same way.
+They were there because of trade rules. For decades, rich countries limited how much clothing each country could sell them, so factories went wherever there was quota to spare. Talamar, with too few people of its own, imported its sewers, mostly Chinese and South Asian women. Mauritius built a free zone in the same years and hired its own women. Talamar went the way of [Saipan](https://www.gmanetwork.com/news/news/content/158764/death-of-saipan-s-garment-industry-shatters-pinoys-dreams/story/), a small Pacific island that imported almost its entire garment workforce.
 
-The workers went home. Most of them, anyway.
+In 2005 the quotas ended, and the factories closed, one after another.
 
-Some never told anyone they were leaving. Some left while a permit still had months to run. Some stayed and found other work, with or without the right papers. The Ministry's records were built to notice people arriving. They were much worse at noticing people going.
-
-So a factory closed, a dormitory emptied, and somewhere a record stayed open.
+Most of the women went home. Some left without telling anyone. Some left with months still to run on a permit. Records are built to notice people arriving. They are much worse at noticing people leave.
 
 ::: {.callout-note .planted appearance="simple" icon=false}
 ## Planted
 The factories closed and most of the workers went home. On paper, some of them never left. Who is here in the records, and gone in life?
 :::
 
-## The people of today
-
-Since the 2000s, Talamar's newest arrivals have come for quieter jobs.
-
-Households that grew rich on oil hire help: cooks, cleaners, nannies, drivers. Domestic workers come from the Philippines, Indonesia and Sri Lanka, the same countries that send them all over the world. Hotels opened along the coast and in the mountains, and they need staff.
-
-And the two seasons from the last post now have people in them. Cooks and lift operators come for the ski season in Kethra; waiters and lifeguards for the beach season on the coast. Some come through a Pacific seasonal scheme, the kind New Zealand started in 2007. They arrive, work a few months, and leave. Then they come back next year.
-
-Notice who runs through every chapter of this story: Filipinos. Galleon crews from Manila. US nationals before 1934. Builders in the 1970s. Garment workers. Domestic workers today. A Filipino family on the island since 1920 and a Filipino nurse who arrived in 2010 share a country of origin. One is a citizen of Talamar. The other is not, and may never be.
-
-[Citizenship and country of birth](https://unstats.un.org/unsd/publication/SeriesM/Series_M67Rev4en.pdf) are different things. Citizenship is a legal status: which state you belong to. Country of birth is a fact about where you started. Neither tells you when you came, or why. In Talamar, those are often the things that matter most.
-
-::: {.callout-note .planted appearance="simple" icon=false}
-## Planted
-The seasonal workers come and go with the snow and the sun. Talamar in January and Talamar in July are not quite the same country. Which one is the real one?
-:::
-
 ## A country of layers
 
-So here is Talamar's population, without a single number in it.
+Look at the chart at the top again. One row runs through almost every chapter: Filipinos. Galleon crews, US nationals, builders, garment workers, domestic workers. A Filipino family on the island since 1920 and a Filipino nurse who arrived in 2010 share where their story starts. One is a citizen of Talamar. The other is not, and may never be.
 
-Polynesian highlanders who were never conquered. A creole coast born from the galleons. Chinese, Portuguese, Japanese and Filipino families let in by one American law and cut off by the next. All of them made citizens in a single day in 1965. Then the miners, the builders, the sewers, the cleaners and the seasonal cooks, who came after the door had closed.
-
-Every wave left something behind. People, first. But also rules: a constitution that made everyone a citizen in one day, a law that closed the door around 1980, permits that reset a clock, camps far from any town, a free zone that boomed and emptied.
+That is what a population is, underneath the number. Every wave left people behind. It also left rules: a constitution that made everyone a citizen in one day, a law that closed the door, permits that reset a clock, camps far from town, a free zone that boomed and emptied.
 
 Those rules are what I build Talamar's population from. Who a person is depends on when their family arrived. When they arrived depends on which gate was open. Which gate was open depends on who ruled the island, and what it was selling. Pull one thread and the others move.
 
