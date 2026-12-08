@@ -97,7 +97,7 @@ The new constitution did something simple and generous. **Everyone then living o
 
 ## Gold, oil and the people who built it
 
-Two years later, prospectors found a lot of gold in Kethra. Real countries have had that luck: [Botswana](https://en.wikipedia.org/wiki/Orapa_diamond_mine) found diamonds a year after its independence. Talamar's gold has a reason to be there, too. The island is not a volcano but a sliver of old continent, like the sunken one under New Zealand, and old continental rock is where gold is found. The gold money paid for the search that found oil and gas offshore.
+Two years later, prospectors found a lot of gold in Kethra. Real countries have had that luck: [Botswana](https://en.wikipedia.org/wiki/Orapa_diamond_mine) found diamonds a year after its independence. Talamar's gold has a reason to be there, too. The island is not a volcano but a sliver of old continent, like the sunken one under New Zealand, and old continental rock is where gold is found. The state refined the gold itself rather than ship the ore abroad, and the gold money paid for the search that found oil and gas offshore.
 
 After that, things moved fast. Here is the next forty years in six steps.
 
@@ -123,15 +123,21 @@ I am not going to tell you whether the law was right. That is not what this seri
 How many years must someone live in Talamar before they count? And who gets to answer that question?
 :::
 
-## The ones who left
+## The ones who left, and the ones who stayed
 
-The garment factories of the Oruun free zone <!--G--> are the clearest case of people arriving for a reason that was never about Talamar.
+In the boom years Talamar built Oruun <!--G-->, on the south coast, as a formal export processing zone: a fence, customs at the gate, licensed factories allowed to sell only abroad. I modelled it on the [export zones of Mumbai](https://pib.gov.in/PressReleasePage.aspx?PRID=1828973) rather than on a free-for-all trading port.
 
-They were there because of trade rules. For decades, rich countries limited how much clothing each country could sell them, so factories went wherever there was quota to spare. Talamar, with too few people of its own, imported its sewers, mostly Chinese and South Asian women. Mauritius built a free zone in the same years and hired its own women. Talamar went the way of [Saipan](https://www.gmanetwork.com/news/news/content/158764/death-of-saipan-s-garment-industry-shatters-pinoys-dreams/story/), a small Pacific island that imported almost its entire garment workforce.
+Two industries filled it, for two very different reasons.
 
-In 2005 the quotas ended, and the factories closed, one after another.
+The first was clothing, and it was there because of trade rules. For decades, rich countries limited how much clothing each country could sell them, so factories went wherever there was quota to spare. Talamar, with too few people of its own, imported its sewers, mostly Chinese and South Asian women. Mauritius built a zone in the same years and hired its own women. Talamar went the way of [Saipan](https://www.gmanetwork.com/news/news/content/158764/death-of-saipan-s-garment-industry-shatters-pinoys-dreams/story/), a small Pacific island that imported almost its entire garment workforce.
 
-Most of the women went home. Some left without telling anyone. Some left with months still to run on a permit. Records are built to notice people arriving. They are much worse at noticing people leave.
+The second was jewellery, and it was there because of the gold. From the late 1980s, licensed workshops inside the zone took gold from the national refinery, weighed in at the gate, and sent it out again as rings and chains, weighed out at the gate. The work needs real skill, so the goldsmiths came mainly from India, where the craft runs deep. They stayed for years, and some brought their families.
+
+In 2005 the clothing quotas ended, and the garment factories closed, one after another.
+
+The jewellery did not go anywhere. The quotas had never been its reason. The gold was still in the mountains, so the goldsmiths stayed.
+
+Most of the garment workers went home. Some left without telling anyone. Some left with months still to run on a permit. Records are built to notice people arriving. They are much worse at noticing people leave.
 
 ::: {.callout-note .planted appearance="simple" icon=false}
 ## Planted
@@ -142,7 +148,7 @@ The factories closed and most of the workers went home. On paper, some of them n
 
 Look at the chart at the top again. One row runs through almost every chapter: Filipinos. Galleon crews, US nationals, builders, garment workers, domestic workers. A Filipino family on the island since 1920 and a Filipino nurse who arrived in 2010 share where their story starts. One is a citizen of Talamar. The other is not, and may never be.
 
-That is what a population is, underneath the number. Every wave left people behind. It also left rules: a constitution that made everyone a citizen in one day, a law that closed the door, permits that reset a clock, camps far from town, a free zone that boomed and emptied.
+That is what a population is, underneath the number. Every wave left people behind. It also left rules: a constitution that made everyone a citizen in one day, a law that closed the door, permits that reset a clock, camps far from town, a zone where one industry left and another stayed.
 
 Those rules are what I build Talamar's population from. Who a person is depends on when their family arrived. When they arrived depends on which gate was open. Which gate was open depends on who ruled the island, and what it was selling. Pull one thread and the others move.
 

@@ -30,7 +30,7 @@ Kethra range
 : The mountains of the north-west, running north to south for nearly 100 km. The highest point is 2,776 m, and the high ground holds snow in winter. First in [I made a country](../posts/talamar_land/index.qmd#raise-mountains-in-the-north-west).
 
 Oruun free zone
-: The port and free trade zone on Talamar's south coast, set up in the oil boom. Its garment factories boomed from the late 1980s and closed after world clothing quotas ended in 2005. First in [Filling it with people](../posts/talamar_people/index.qmd#the-ones-who-left).
+: The formal export processing zone on Talamar's south coast, set up in the oil boom: customs at the gate, licensed units that may sell only abroad. Garment factories from the 1980s closed after world clothing quotas ended in 2005; jewellery workshops, working gold from the national refinery, stayed. First in [Filling it with people](../posts/talamar_people/index.qmd#the-ones-who-left-and-the-ones-who-stayed).
 
 Plot
 : The smallest piece of land in Talamar, each with its own code. Every house, shop, mine camp and empty lot sits on one. There are 554,869 plots. First in [I made a country](../posts/talamar_land/index.qmd#number-every-plot).
