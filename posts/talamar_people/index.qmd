@@ -2,8 +2,8 @@
 title: "Filling it with people"
 subtitle: "Who came to Talamar, why they came, and what became of them."
 date: "2026-12-10"
-description: "Eight centuries of arrivals on an invented island, and the rules each one left behind for the census."
-categories: [official statistics, census, Talamar]
+description: "I could give Talamar any number of people. But a number of people is a mosaic of history."
+categories: [Talamar, population, history]
 draft: true
 ---
 
@@ -16,17 +16,19 @@ draft: true
 
 The last post ended with an empty island and a promise: next time, filling it with people.
 
-I thought this would be the easy part. Pick a total, split it by age and sex, sprinkle it over the map. Done.
+So let's fill it.
 
-Then I tried to answer the questions the last post left behind. Where do the miners sleep? Who lives in the highland valleys, and why do they govern themselves? Why is Ishvar Wells a tangle of lanes when every other town is a grid?
+That sounds easy. I could pick a number, two million, three million, and spread it over the map. Nobody could tell me I was wrong. It is my country.
 
-None of them has a numerical answer. Every one of them has a historical one.
+But a number of people is not a pile. It is a mosaic.
 
-People are not just numbers. Each person in a census is there because somebody, at some point, decided to come, or decided to stay, or was not allowed to leave, or was not allowed in. A census counts the result of all those decisions on one day. Whoever counts a country is counting its history, whether they know it or not.
+Every person in it is there because somebody, at some point, decided to come, or decided to stay, or was not allowed to leave, or was not allowed in. Their language, their religion, the town they live in, whether they can vote: most of that was settled long before they were born. People are not just numbers. Behind every number is a history.
 
-So before Talamar gets a single number, it gets a past. This post is that past, told through the people who arrived: who they were, why they came, and what each wave left behind for the census to deal with.
+The last post left questions on the map, too. Who lives in the highland valleys, and why do they govern themselves? Why is Ishvar Wells a tangle of lanes when every other town is a grid? Where do the miners sleep? None of them has an answer in geography. Every one of them has an answer in history.
 
-There will be no population figures today. Those come next time.
+So before Talamar gets a single number, it gets a past. This post is that past, told through the people who arrived: who they were, why they came, and what each wave left behind.
+
+There will be no population figures today. Those come later, and they will come out of this history, not the other way round.
 
 ## Who settles an island in the middle of nowhere?
 
@@ -92,7 +94,7 @@ In the last post I gave Kethra's valleys "autonomous highland councils" <!--G-->
 
 ::: {.callout-note .planted appearance="simple" icon=false}
 ## Planted
-The highlands were never conquered, and never counted by any of the governments that claimed them. When a census taker finally walks up the valley, who decides whether the door opens?
+The highlands were never conquered, and none of the governments that claimed them ever really knew them. What does a country do with a part of itself it has never been able to see?
 :::
 
 ## Three flags
@@ -135,8 +137,6 @@ Not after a war. The United States simply let it go. A remote island with some f
 
 The new constitution did something simple and generous. **Everyone then living on the island became a citizen.** The highland Polynesians, the creole coast, the Chinese, Portuguese, Japanese and Filipino families, the Americans who chose to stay. All of them, on the same day, under the same rule.
 
-Five years later, in time for the UN's 1970 round of world censuses, the new country counted itself for the first time. That was the first job of the Office of the Ledger <!--G-->, Talamar's statistics office. We will meet it properly next time.
-
 ::: {.callout-note .planted appearance="simple" icon=false}
 ## Planted
 In 1965, being a citizen meant being here. What happens to a country when that rule changes, and to the people who arrive the day after?
@@ -154,7 +154,7 @@ Gold mines need people, and Talamar did not have enough. The miners came from ac
 
 So Polynesian miners came to work in Kethra, below the valleys of the Polynesian highlanders. Cousins in culture, strangers in law: one group were citizens of Talamar, the other were guests on a work permit. They lived in camps near the mines, far from any town.
 
-That answers part of a question from the last post: who are the miners, and where do they sleep? It does not answer the harder part. Where does a census say they *live*?
+That answers part of a question from the last post: who are the miners, and where do they sleep? It does not answer the harder part. Where do they *live*: in the camp where they spend most nights, or in the home on another island where their money goes?
 
 ## The builders
 
@@ -211,11 +211,11 @@ The workers went home. Most of them, anyway.
 
 Some never told anyone they were leaving. Some left while a permit still had months to run. Some stayed and found other work, with or without the right papers. The Ministry's records were built to notice people arriving. They were much worse at noticing people going.
 
-In the post on registers, one item on the bill was *people who left but are still counted*. It sounded abstract then. In Talamar it has a history now: a factory that closed, a dormitory that emptied, and a record that stayed open.
+So a factory closed, a dormitory emptied, and somewhere a record stayed open.
 
 ::: {.callout-note .planted appearance="simple" icon=false}
 ## Planted
-The factories closed and the workers went home. Some of them are still on the books. How many, and how would anyone find out?
+The factories closed and most of the workers went home. On paper, some of them never left. Who is here in the records, and gone in life?
 :::
 
 ## The people of today
@@ -228,11 +228,11 @@ And the two seasons from the last post now have people in them. Cooks and lift o
 
 Notice who runs through every chapter of this story: Filipinos. Galleon crews from Manila. US nationals before 1934. Builders in the 1970s. Garment workers. Domestic workers today. A Filipino family on the island since 1920 and a Filipino nurse who arrived in 2010 share a country of origin. One is a citizen of Talamar. The other is not, and may never be.
 
-A census asks about [citizenship and country of birth](https://unstats.un.org/unsd/publication/SeriesM/Series_M67Rev4en.pdf), and they are different questions. Citizenship is a legal status: which state you belong to. Country of birth is a fact about where you started. Neither of them tells you when you came, or why. In Talamar, those are often the things that matter most.
+[Citizenship and country of birth](https://unstats.un.org/unsd/publication/SeriesM/Series_M67Rev4en.pdf) are different things. Citizenship is a legal status: which state you belong to. Country of birth is a fact about where you started. Neither tells you when you came, or why. In Talamar, those are often the things that matter most.
 
 ::: {.callout-note .planted appearance="simple" icon=false}
 ## Planted
-The seasonal workers are real now, and they come and go with the snow and the sun. Census day is still not chosen. Whose country is Talamar on that day?
+The seasonal workers come and go with the snow and the sun. Talamar in January and Talamar in July are not quite the same country. Which one is the real one?
 :::
 
 ## A country of layers
@@ -241,10 +241,10 @@ So here is Talamar's population, without a single number in it.
 
 Polynesian highlanders who were never conquered. A creole coast born from the galleons. Chinese, Portuguese, Japanese and Filipino families let in by one American law and cut off by the next. All of them made citizens in a single day in 1965. Then the miners, the builders, the sewers, the cleaners and the seasonal cooks, who came after the door had closed.
 
-Every wave left something behind. People, first. But also rules, and records, and gaps in the records: camps far from any town, a door that closed around 1980, a clock that resets, a factory that shut while its workers were still on the books.
+Every wave left something behind. People, first. But also rules: a constitution that made everyone a citizen in one day, a law that closed the door around 1980, permits that reset a clock, camps far from any town, a free zone that boomed and emptied.
 
-Every one of those will turn up in the census.
+Those rules are what I build Talamar's population from. Who a person is depends on when their family arrived. When they arrived depends on which gate was open. Which gate was open depends on who ruled the island, and what it was selling. Pull one thread and the others move.
 
-I know the true answer for every one of these people, because I made them up. The Office of the Ledger does not. It only sees its registers.
+I know every one of these people, because I made them up. Now I have to make them add up.
 
-Next time: how many people of each kind live in Talamar, and how good the records really are.
+Next time: turning these stories into numbers. And why, before writing a single equation, I had to draw a lot of arrows.
