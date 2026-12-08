@@ -1,0 +1,45 @@
+```{=html}
+<style>
+.pf { margin: 2.2rem 0; --pf-sea: color-mix(in srgb, var(--accent) 9%, var(--paper));
+  --pf-land: color-mix(in srgb, var(--quiet) 30%, var(--paper));
+  --pf-p: #2E8B6E; --pf-s: #C2763A; --pf-u: #4F7FC0; --pf-i: #B8860B; }
+body.quarto-dark .pf { --pf-p: #5FC4A0; --pf-s: #E0995F; --pf-u: #7FA8E0; --pf-i: #E0B84A; }
+.pf svg { width: 100%; height: auto; display: block; font-family: "Bricolage Grotesque", system-ui, sans-serif; }
+.pf figcaption { font-style: italic; color: var(--quiet); font-size: 0.95rem; margin-top: 0.6rem; }
+.pf-sea { fill: var(--pf-sea); }
+.pf-land { fill: var(--pf-land); }
+.pf-grat { stroke: var(--rule); stroke-width: 0.6; }
+.pf-east { fill: none; stroke: var(--accent); stroke-width: 2.4; stroke-linecap: round; }
+.pf-west { fill: none; stroke: var(--quiet); stroke-width: 1.6; stroke-dasharray: 5 4; }
+.pf-head { fill: var(--accent); } .pf-head2 { fill: var(--quiet); }
+.pf-place { fill: var(--ink); }
+.pf-talamar { fill: var(--mark); stroke: var(--ink); stroke-width: 1.4; }
+.pf-lab { fill: var(--ink); font-size: 13px; paint-order: stroke; stroke: var(--paper); stroke-width: 3px; stroke-linejoin: round; }
+.pf-row { font-size: 12.5px; font-weight: 600; }
+.pf-small { font-size: 11.5px; } .pf-strong { font-weight: 600; }
+.pf-tick { fill: var(--quiet); font-size: 10.5px; }
+.pf-axis { stroke: var(--quiet); stroke-width: 1; fill: none; }
+.pf-rowline { stroke: var(--rule); stroke-width: 0.8; }
+.pf-event { stroke: var(--ink); stroke-width: 1; stroke-dasharray: 3 3; opacity: 0.55; }
+.pf-come.pf-p { fill: var(--pf-p); } .pf-come.pf-s { fill: var(--pf-s); }
+.pf-come.pf-u { fill: var(--pf-u); } .pf-come.pf-i { fill: var(--pf-i); }
+.pf-stay { opacity: 0.35; }
+.pf-r { cursor: pointer; outline: none; }
+.pf-shut { stroke: var(--ink); stroke-width: 2.2; }
+.pf-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 0.7rem; }
+.pf-card { position: relative; border: 1px solid var(--rule); border-top: 4px solid var(--pf-i); border-radius: 4px; padding: 0.7rem 0.8rem 0.6rem; font-size: 0.9rem; }
+.pf-card h4 { margin: 0 0 0.1rem; font-size: 1.05rem; }
+.pf-card p { margin: 0 0 0.35rem; line-height: 1.4; }
+.pf-cy { color: var(--quiet); font-size: 0.82rem; }
+.pf-cw { color: var(--ink); }
+.pf-cn { position: absolute; top: 0.5rem; right: 0.7rem; color: var(--quiet); font-size: 0.8rem; }
+.pf-hit { fill: transparent; }
+.pf-r:hover .pf-hit, .pf-r:focus-visible .pf-hit { fill: color-mix(in srgb, var(--mark) 10%, transparent); }
+.pf-r.on .pf-hit { fill: color-mix(in srgb, var(--mark) 22%, transparent); }
+.pf-story { min-height: 5.6em; margin: 0.4rem 0 0; padding: 0.6rem 0.9rem; border-left: 3px solid var(--mark);
+  background: color-mix(in srgb, var(--mark) 7%, transparent); font-size: 0.95rem; }
+.pf-story p { margin: 0 0 0.2rem; } .pf-st { font-weight: 600; } .pf-sw, .pf-ss { color: var(--ink); }
+.pf-stay.pf-p { fill: var(--pf-p); } .pf-stay.pf-s { fill: var(--pf-s); }
+.pf-stay.pf-u { fill: var(--pf-u); } .pf-stay.pf-i { fill: var(--pf-i); }
+</style>
+```
