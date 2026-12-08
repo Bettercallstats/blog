@@ -20,8 +20,20 @@ Dry country
 Elthar
 : Talamar's currency. One elthar is 100 thaks. First in [I made a country](../posts/talamar_land/index.qmd#talamar-at-a-glance).
 
+Highland councils
+: The self-governing councils of the Kethra valleys, home to the Polynesian highlanders who retreated there in the Spanish centuries and were never fully conquered. What is left of a frontier that was never closed. First in [Filling it with people](../posts/talamar_people/index.qmd#the-mountains).
+
+Ishvar Wells
+: The old city at the edge of the dry country, founded as the colonial town of the Spanish supply station. Its lanes are older than any grid. First in [Filling it with people](../posts/talamar_people/index.qmd#the-galleons).
+
 Kethra range
 : The mountains of the north-west, running north to south for nearly 100 km. The highest point is 2,776 m, and the high ground holds snow in winter. First in [I made a country](../posts/talamar_land/index.qmd#raise-mountains-in-the-north-west).
+
+Office of the Ledger
+: Talamar's statistics office, independent by law. It ran the first census of independent Talamar in the 1970 round. First in [Filling it with people](../posts/talamar_people/index.qmd#the-people-of-1965).
+
+Oruun free zone
+: The port and free trade zone on Talamar's south coast, set up in the oil boom. Its garment factories boomed from the late 1980s and closed after world clothing quotas ended in 2005. First in [Filling it with people](../posts/talamar_people/index.qmd#the-sewing-machines).
 
 Plot
 : The smallest piece of land in Talamar, each with its own code. Every house, shop, mine camp and empty lot sits on one. There are 554,869 plots. First in [I made a country](../posts/talamar_land/index.qmd#number-every-plot).
