@@ -248,3 +248,5 @@ Those rules are what I build Talamar's population from. Who a person is depends 
 I know every one of these people, because I made them up. Now I have to make them add up.
 
 Next time: turning these stories into numbers. And why, before writing a single equation, I had to draw a lot of arrows.
+
+If you read my [Potential Outcomes](../potential_outcomes/index.qmd) post, you may remember a promise at the end of it: graphical causal models. This is where they finally arrive.
