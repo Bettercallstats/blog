@@ -1,0 +1,6 @@
+```{=html}
+<figure class="viz ch" role="img" aria-label="Oil price falls then projects cancelled then jobs end then pay falls, few leave then less sent home; shared rooms; fewer families join then rents fall; shops hire fewer, next year">
+<div class="ch-row "><span class="ch-box ch-given">Oil price falls</span><span class="ch-arrow" aria-hidden="true">→</span><span class="ch-box ch-">projects cancelled</span><span class="ch-arrow" aria-hidden="true">→</span><span class="ch-box ch-">jobs end</span><span class="ch-arrow" aria-hidden="true">→</span><span class="ch-box ch-">pay falls, few leave</span><span class="ch-arrow" aria-hidden="true">→</span><span class="ch-box ch-">less sent home; shared rooms; fewer families join</span><span class="ch-arrow" aria-hidden="true">→</span><span class="ch-box ch-out">rents fall; shops hire fewer, next year</span></div>
+<figcaption>1986, the first steps of the oil crash through Talamar.</figcaption>
+</figure>
+```

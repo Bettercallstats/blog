@@ -1,0 +1,6 @@
+```{=html}
+<figure class="viz ch" role="img" aria-label="When you arrived then which gate was open then citizen in 1965, or not then years of residence then the vote">
+<div class="ch-row "><span class="ch-box ch-given">When you arrived</span><span class="ch-arrow" aria-hidden="true">→</span><span class="ch-box ch-dial">which gate was open</span><span class="ch-arrow" aria-hidden="true">→</span><span class="ch-box ch-">citizen in 1965, or not</span><span class="ch-arrow" aria-hidden="true">→</span><span class="ch-box ch-">years of residence</span><span class="ch-arrow" aria-hidden="true">→</span><span class="ch-box ch-out">the vote</span></div>
+<figcaption>Talamar&#x27;s history, read as arrows.</figcaption>
+</figure>
+```

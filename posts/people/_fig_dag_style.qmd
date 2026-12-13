@@ -1,0 +1,72 @@
+```{=html}
+<style>
+.dg, .ch, .pcs { margin: 2.2rem 0;
+  --dg-given: #4F7FC0; --dg-dial: #8A63B8; --dg-on1: #C2763A; --dg-on2: #2E8B6E; }
+body.quarto-dark .dg, body.quarto-dark .ch, body.quarto-dark .pcs { --dg-given: #7FA8E0; --dg-dial: #B79BE0; --dg-on1: #E0995F; --dg-on2: #5FC4A0; }
+.dg figcaption, .ch figcaption, .pcs figcaption { font-style: italic; color: var(--quiet); font-size: 0.95rem; margin-top: 0.6rem; }
+.dg-svg { width: 100%; height: auto; display: block; font-family: "Bricolage Grotesque", system-ui, sans-serif; }
+.dg-svg text { fill: var(--ink); font-size: 11px; }
+.dg-year text { font-size: 12px; }
+.dg-svg .cluster > text { font-weight: 700; letter-spacing: 0.06em; fill: var(--quiet); font-size: 13px; }
+.dg-svg .cluster > path, .dg-svg .cluster > polygon { fill: none; stroke: var(--rule); stroke-width: 1.2; }
+.dg-svg .node path, .dg-svg .node polygon { fill: var(--paper); stroke: var(--quiet); stroke-width: 1; }
+.dg-svg .dg-given path, .dg-svg .dg-given polygon { fill: color-mix(in srgb, var(--dg-given) 14%, var(--paper)); stroke: var(--dg-given); }
+.dg-svg .dg-dial path, .dg-svg .dg-dial polygon { fill: color-mix(in srgb, var(--dg-dial) 14%, var(--paper)); stroke: var(--dg-dial); }
+.dg-svg .dg-stock path, .dg-svg .dg-stock polygon { stroke-dasharray: 4 3; }
+.dg-svg .dg-out path, .dg-svg .dg-out polygon { stroke: var(--ink); stroke-width: 2; }
+.dg-svg .edge path { fill: none; stroke: var(--quiet); stroke-width: 1; }
+.dg-svg .edge polygon { fill: var(--quiet); stroke: var(--quiet); }
+.dg-svg .dg-hand path { stroke-dasharray: 5 4; stroke: var(--mark); stroke-width: 1.6; }
+.dg-svg .dg-hand polygon { fill: var(--mark); stroke: var(--mark); }
+.dg-svg .edge text { fill: var(--quiet); font-size: 10.5px; }
+/* explorer */
+.dg-wrap { overflow-x: auto; }
+#dg-explorer .dg-wrap { border: 1px solid var(--rule); border-radius: 4px; }
+#dg-explorer .dg-svg { min-width: 760px; }
+#dg-explorer .dg-svg .cluster > text { font-size: 34px; }
+#dg-explorer .dg-n { cursor: pointer; outline: none; }
+#dg-explorer .dg-n:focus-visible path, #dg-explorer .dg-n:focus-visible polygon { stroke: var(--mark); stroke-width: 3; }
+.dg-active .node, .dg-active .edge { opacity: 0.16; transition: opacity 0.25s; }
+.dg-active .node.dg-on1, .dg-active .node.dg-on2, .dg-active .edge.dg-on1, .dg-active .edge.dg-on2 { opacity: 1; }
+.dg-active .node.dg-on1 path, .dg-active .node.dg-on1 polygon { stroke: var(--dg-on1); stroke-width: 2; fill: color-mix(in srgb, var(--dg-on1) 18%, var(--paper)); }
+.dg-active .node.dg-on2 path, .dg-active .node.dg-on2 polygon { stroke: var(--dg-on2); stroke-width: 2; fill: color-mix(in srgb, var(--dg-on2) 18%, var(--paper)); }
+.dg-active .node.dg-start path, .dg-active .node.dg-start polygon { stroke-width: 4; }
+.dg-active .edge.dg-on1 path { stroke: var(--dg-on1); stroke-width: 1.8; } .dg-active .edge.dg-on1 polygon { fill: var(--dg-on1); stroke: var(--dg-on1); }
+.dg-active .edge.dg-on2 path { stroke: var(--dg-on2); stroke-width: 1.8; } .dg-active .edge.dg-on2 polygon { fill: var(--dg-on2); stroke: var(--dg-on2); }
+.dg-btns { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-bottom: 0.6rem; }
+.dg-btn { font: inherit; font-size: 0.9rem; padding: 0.3rem 0.8rem; border-radius: 999px; border: 1px solid var(--rule); background: transparent; color: var(--ink); cursor: pointer; }
+.dg-btn:hover { border-color: var(--mark); }
+.dg-btn.on { background: color-mix(in srgb, var(--mark) 30%, transparent); border-color: var(--mark); }
+.dg-key { font-size: 0.85rem; color: var(--quiet); margin: 0.5rem 0; }
+.dg-k { display: inline-block; width: 0.9em; height: 0.9em; border-radius: 3px; vertical-align: -0.1em; margin: 0 0.25rem 0 0.7rem; border: 2px solid; }
+.dg-k1 { border-color: var(--dg-on1); background: color-mix(in srgb, var(--dg-on1) 18%, transparent); margin-left: 0; }
+.dg-k2 { border-color: var(--dg-on2); background: color-mix(in srgb, var(--dg-on2) 18%, transparent); }
+.dg-k0 { border-color: var(--rule); }
+.dg-msg { margin: 0.4rem 0 0; padding: 0.6rem 0.9rem; border-left: 3px solid var(--mark); background: color-mix(in srgb, var(--mark) 7%, transparent); font-size: 0.95rem; }
+.dg-msg p { margin: 0 0 0.3rem; } .dg-msg .dg-st { font-weight: 600; } .dg-hint { color: var(--quiet); }
+.dg-msg ol { margin: 0.2rem 0 0.4rem; padding-left: 1.4rem; columns: 2 16rem; column-gap: 1.5rem; font-size: 0.9rem; }
+.dg-msg summary { cursor: pointer; font-weight: 600; }
+/* chains */
+.ch-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 0.4rem; }
+.ch-branch { margin-top: 0.5rem; padding-top: 0.5rem; border-top: 1px dashed var(--rule); }
+.ch-box { border: 1px solid var(--quiet); border-radius: 6px; padding: 0.25rem 0.6rem; font-size: 0.92rem; line-height: 1.3; background: var(--paper); }
+.ch-given { border-color: var(--dg-given); background: color-mix(in srgb, var(--dg-given) 12%, var(--paper)); }
+.ch-dial { border-color: var(--dg-dial); background: color-mix(in srgb, var(--dg-dial) 12%, var(--paper)); }
+.ch-out { border: 2px solid var(--ink); font-weight: 600; }
+.ch-miss { border: 2px dashed var(--mark); }
+.ch-wrong { text-decoration: line-through; text-decoration-color: var(--dg-on1); color: var(--quiet); }
+.ch-arrow { color: var(--quiet); font-size: 1.1rem; }
+/* six people */
+.pc-tabs { display: flex; gap: 0.4rem; margin-bottom: 0.5rem; }
+.pc-tab { font: inherit; font-size: 0.9rem; padding: 0.3rem 0.9rem; border-radius: 999px; border: 1px solid var(--rule); background: transparent; color: var(--ink); cursor: pointer; }
+.pc-tab.on { background: color-mix(in srgb, var(--mark) 30%, transparent); border-color: var(--mark); }
+.pc-scroll { overflow-x: auto; }
+@media (max-width: 600px) { main.content table.pc { font-size: 0.8rem; } table.pc td, table.pc th { padding: 0.2rem 0.3rem; } }
+.pc-note { font-size: 0.95rem; margin: 0 0 0.5rem; }
+main.content table.pc { width: 100%; font-size: 0.9rem; margin: 0; }
+table.pc td, table.pc th { padding: 0.25rem 0.5rem; }
+table.pc td.pc-bad { background: color-mix(in srgb, var(--dg-on1) 22%, transparent); font-weight: 600; }
+table.pc tr.pc-why td { font-size: 0.82rem; color: var(--quiet); font-style: italic; padding-top: 0; border-top: none; }
+table.pc tr.pc-whybad td { color: var(--dg-on1); }
+</style>
+```
