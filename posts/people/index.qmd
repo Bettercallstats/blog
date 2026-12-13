@@ -4,7 +4,7 @@ subtitle: "Pull one thread, and the rest of the country moves."
 date: "2026-12-13"
 description: "In 1964 America sent its farm workers home, and wages did not rise. I nearly made the same mistake filling Talamar with people."
 categories: [Talamar, causal inference, population]
-draft: true
+draft: false
 ---
 
 <!-- "People" writing thread (15_people_post), rewritten 2026-12-13 in three acts: the puzzle, my mistake, the machine.
