@@ -56,6 +56,28 @@ body.quarto-dark .dg, body.quarto-dark .ch, body.quarto-dark .pcs { --dg-given: 
 .ch-miss { border: 2px dashed var(--mark); }
 .ch-wrong { text-decoration: line-through; text-decoration-color: var(--dg-on1); color: var(--quiet); }
 .ch-arrow { color: var(--quiet); font-size: 1.1rem; }
+/* guess */
+.gs-q { font-weight: 600; margin: 0 0 0.5rem; }
+.gs-opts { display: flex; flex-direction: column; gap: 0.4rem; margin-bottom: 0.6rem; }
+.gs-opt { font: inherit; font-size: 0.95rem; text-align: left; padding: 0.45rem 0.9rem; border-radius: 6px; border: 1px solid var(--rule); background: transparent; color: var(--ink); cursor: pointer; }
+.gs-opt:hover { border-color: var(--mark); }
+.gs-opt.on { border-color: var(--mark); background: color-mix(in srgb, var(--mark) 22%, transparent); }
+.gs-opt.right { border: 2px solid var(--dg-on2); }
+.gs-reveal { padding: 0.6rem 0.9rem; border-left: 3px solid var(--mark); background: color-mix(in srgb, var(--mark) 7%, transparent); }
+.gs-reveal p { margin: 0 0 0.5rem; font-size: 0.95rem; } .gs-verdict { font-weight: 600; }
+/* make a person */
+.mk-btns { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+.mk-tally { font-size: 0.9rem; color: var(--quiet); min-height: 1.3em; margin: 0.4rem 0; }
+table.pc tr.mk-bad td { background: color-mix(in srgb, var(--dg-on1) 16%, transparent); }
+table.pc tr.mk-why td { font-size: 0.82rem; color: var(--quiet); font-style: italic; padding-top: 0; border-top: none; }
+table.pc tr.mk-whybad td { color: var(--dg-on1); }
+/* Joy's year, step by step */
+.bd .bd-hide { opacity: 0; transition: opacity 0.3s; }
+.bd .node, .bd .edge { transition: opacity 0.3s; }
+.bd .node.bd-new path, .bd .node.bd-new polygon { stroke: var(--mark); stroke-width: 2.4; }
+.bd-text { min-height: 4.2em; margin: 0.5rem 0; padding: 0.5rem 0.9rem; border-left: 3px solid var(--mark); background: color-mix(in srgb, var(--mark) 7%, transparent); font-size: 0.95rem; }
+.bd-nav { display: flex; align-items: center; gap: 0.7rem; } .bd-count { color: var(--quiet); font-size: 0.85rem; }
+.dg-btn:disabled { opacity: 0.4; cursor: default; }
 /* six people */
 .pc-tabs { display: flex; gap: 0.4rem; margin-bottom: 0.5rem; }
 .pc-tab { font: inherit; font-size: 0.9rem; padding: 0.3rem 0.9rem; border-radius: 999px; border: 1px solid var(--rule); background: transparent; color: var(--ink); cursor: pointer; }

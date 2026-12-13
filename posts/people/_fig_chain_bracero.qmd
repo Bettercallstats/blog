@@ -1,6 +1,0 @@
-```{=html}
-<figure class="viz ch" role="img" aria-label="Braceros shut out, 1964 then fewer farm workers then higher wages for Americans (it did not happen); but also fewer farm workers then farmers buy machines then tomatoes picked by machine; crops with no machine shrink">
-<div class="ch-row "><span class="ch-box ch-dial">Braceros shut out, 1964</span><span class="ch-arrow" aria-hidden="true">→</span><span class="ch-box ch-">fewer farm workers</span><span class="ch-arrow" aria-hidden="true">→</span><span class="ch-box ch-wrong">higher wages for Americans (it did not happen)</span></div><div class="ch-row ch-branch"><span class="ch-box ch-">fewer farm workers</span><span class="ch-arrow" aria-hidden="true">→</span><span class="ch-box ch-miss">farmers buy machines</span><span class="ch-arrow" aria-hidden="true">→</span><span class="ch-box ch-out">tomatoes picked by machine; crops with no machine shrink</span></div>
-<figcaption>Top: the arrow everyone drew. Bottom: the one they missed, and what happened.</figcaption>
-</figure>
-```

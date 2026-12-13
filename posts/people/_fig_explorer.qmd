@@ -1,6 +1,6 @@
 ```{=html}
 <figure class="viz dg" id="dg-explorer">
-<div class="dg-btns" role="group" aria-label="Start from"><button type="button" class="dg-btn" data-n="e_oilp">Oil price falls</button><button type="button" class="dg-btn" data-n="p_natlaw">The 1980 law never passes</button><button type="button" class="dg-btn" data-n="p_famdec">A goldsmith brings his family</button><button type="button" class="dg-btn dg-clear">Clear</button></div>
+<div class="dg-btns" role="group" aria-label="Start from"><button type="button" class="dg-btn" data-n="e_oilp">Oil price falls</button><button type="button" class="dg-btn" data-n="x_fees">Permit fees change</button><button type="button" class="dg-btn" data-n="p_famdec">A worker brings her family</button><button type="button" class="dg-btn dg-clear">Clear</button></div>
 <div class="dg-wrap"><svg class="dg-svg" role="img" aria-label="The whole causal graph of one year in Talamar: 111 boxes and 266 arrows, the economy on one side and the people on the other. Choose a starting point to light up everything it touches; the list below the figure names them."
  viewBox="0.00 0.00 2249.00 1853.26" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 1849.26)">

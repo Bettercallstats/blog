@@ -1,0 +1,67 @@
+```{=html}
+<figure class="viz mk" id="mk-person">
+<div class="mk-btns"><button type="button" class="dg-btn mk-q">Make a person the quick way</button><button type="button" class="dg-btn mk-c">Make one from causes</button><button type="button" class="dg-btn mk-x">Clear</button></div>
+<p class="mk-tally" aria-live="polite"></p>
+<div class="pc-scroll"><table class="pc mk-t"><thead><tr><th>Age</th><th>Born in</th><th>Job</th><th>Arrived</th><th>Citizen</th></tr></thead><tbody></tbody></table></div>
+<figcaption>The quick way draws each column on its own from a sensible list. The other way draws each person from what causes them. Invented for illustration; no numbers from the model.</figcaption>
+</figure>
+<script>
+(function () {
+  const f = document.getElementById("mk-person"); if (!f) return;
+  const pick = a => a[Math.floor(Math.random() * a.length)];
+  const NOW = 2026;
+  const AGES = [4, 9, 16, 23, 31, 38, 45, 52, 61, 70];
+  const BORN = ["Talamar", "Talamar", "Philippines", "India", "Nepal", "Tonga", "Bangladesh", "Indonesia"];
+  const JOBS = ["Student", "Domestic worker", "Goldsmith", "Builder", "Garment worker", "Gold miner", "Teacher", "Hotel cook", "Retired"];
+  const ARR = ["born here", "born here", 1972, 1984, 1995, 2003, 2011, 2019];
+  function quick() {
+    const p = { age: pick(AGES), born: pick(BORN), job: pick(JOBS), arr: pick(ARR), cit: pick(["Yes", "No"]) };
+    const bad = [];
+    if (p.age < 16 && p.job !== "Student") bad.push("a " + p.age + "-year-old " + p.job.toLowerCase());
+    if (p.job === "Retired" && p.age < 55) bad.push("retired at " + p.age);
+    if (p.job === "Student" && p.age > 30) bad.push("a student at " + p.age);
+    if (typeof p.arr === "number" && p.arr < NOW - p.age) bad.push("arrived in " + p.arr + ", before being born");
+    if (p.born === "Talamar" && p.arr !== "born here") bad.push("born in Talamar, yet arrived in " + p.arr);
+    if (p.born !== "Talamar" && p.arr === "born here") bad.push("born in " + p.born + ", yet born here");
+    if (p.job === "Garment worker") bad.push("sews garments today, though the factories closed in 2005");
+    if (p.cit === "Yes" && p.born !== "Talamar" && typeof p.arr === "number" && p.arr > 1965) bad.push("came after 1965, yet a citizen");
+    return [p, bad, ""];
+  }
+  const CORR = { "Domestic worker": [["Philippines", "Indonesia", "Sri Lanka"], 2000, "households recruit from Manila, Jakarta and Colombo"],
+    "Goldsmith": [["India"], 1988, "Oruun's jewellery workshops recruit skilled goldsmiths from India"],
+    "Builder": [["Philippines", "Nepal", "Bangladesh"], 1986, "after 1986 the builders came from South Asia and the Philippines"],
+    "Gold miner": [["Tonga", "Samoa"], 1967, "the mines have recruited from the Pacific since the gold find"],
+    "Hotel cook": [["Philippines", "Nepal"], 2000, "the hotels came with tourism, after 2000"],
+    "Nurse": [["Philippines", "India"], 1990, "the hospitals recruit nurses abroad"] };
+  const NJOBS = [["Student", 17, 24], ["Teacher", 25, 62], ["Civil servant", 25, 62], ["Hotel receptionist", 20, 45], ["Fisher", 20, 65], ["Shop owner", 30, 65], ["Retired", 63, 85]];
+  function causal() {
+    if (Math.random() < 0.35) {
+      const [job, lo, hi] = pick(NJOBS), age = lo + Math.floor(Math.random() * (hi - lo + 1));
+      return [{ age, born: "Talamar", job, arr: "born here", cit: "Yes" }, [], "family on the island in 1965, so a citizen by birth; a " + job.toLowerCase() + " at " + age];
+    }
+    const job = pick(Object.keys(CORR)), [orig, from, why] = CORR[job];
+    const arr = Math.max(from, 1990) + Math.floor(Math.random() * (2025 - Math.max(from, 1990)));
+    const age = Math.min(64, NOW - arr + 20 + Math.floor(Math.random() * 15));
+    return [{ age, born: pick(orig), job, arr, cit: "No" }, [], why + "; arrived after the door closed, so not a citizen"];
+  }
+  const body = f.querySelector("tbody"), tally = f.querySelector(".mk-tally");
+  let n = 0, nb = 0;
+  function add(gen, how) {
+    const [p, bad, why] = gen();
+    n++; if (bad.length) nb++;
+    const tr = document.createElement("tr"); tr.className = bad.length ? "mk-bad" : "";
+    [p.age, p.born, p.job, p.arr, p.cit].forEach(v => { const td = document.createElement("td"); td.textContent = v; tr.appendChild(td); });
+    const tr2 = document.createElement("tr"); tr2.className = "mk-why" + (bad.length ? " mk-whybad" : "");
+    const td = document.createElement("td"); td.colSpan = 5;
+    td.textContent = (how === "q" ? (bad.length ? "Impossible: " + bad.join("; ") + "." : "Looks fine, this time.") : "Made from causes: " + why + ".");
+    tr2.appendChild(td);
+    body.prepend(tr2); body.prepend(tr);
+    while (body.children.length > 12) body.lastElementChild.remove();
+    tally.textContent = n + (n === 1 ? " person" : " people") + " made, " + nb + " impossible.";
+  }
+  f.querySelector(".mk-q").addEventListener("click", () => add(quick, "q"));
+  f.querySelector(".mk-c").addEventListener("click", () => add(causal, "c"));
+  f.querySelector(".mk-x").addEventListener("click", () => { body.innerHTML = ""; n = nb = 0; tally.textContent = ""; });
+})();
+</script>
+```

@@ -1,139 +1,130 @@
 ---
 title: "People"
-subtitle: "Why I drew arrows before I made a single person."
+subtitle: "Pull one thread, and the rest of the country moves."
 date: "2026-12-13"
-description: "I could have made up two million people in an afternoon. It took me a long time to see why that would not work."
+description: "In 1964 America sent its farm workers home, and wages did not rise. I nearly made the same mistake filling Talamar with people."
 categories: [Talamar, causal inference, population]
 draft: true
 ---
 
-<!-- "People" writing thread, 2026-12-13. Plan: claude/09_blog_plan.md ("People": the plan) in the talamar repo.
-     Figures: _fig_layers and _fig_galleons from posts/talamar_people/make_people_figures.py (the parked draft);
-     the graph figures from posts/people/make_people_dag_figures.py, generated from the model's own graph file.
-     No population numbers in this post, on purpose. The graph is the working draft of 2026-12-11.
-     Talamar glossary terms on first use are marked with a G comment. -->
+<!-- "People" writing thread (15_people_post), rewritten 2026-12-13 in three acts: the puzzle, my mistake, the machine.
+     Plan: claude/09_blog_plan.md in the talamar repo. Figures: _fig_layers and _fig_galleons from
+     posts/talamar_people/make_people_figures.py (the parked draft); the rest from posts/people/make_people_dag_figures.py,
+     generated from the model's own graph file. No population numbers in this post, on purpose.
+     The graph is the working draft of 2026-12-11. Talamar glossary terms on first use are marked with a G comment. -->
 
 {{< include _fig_style.qmd >}}
 {{< include _fig_dag_style.qmd >}}
 
+In 1964 the United States sent home the Mexican farm workers it had relied on for twenty years.
+
+They were called *braceros*, "the ones who work with their arms". At the programme's peak, nearly half a million came every year to pick tomatoes, cotton and sugar beet. Then Congress ended it, and the reasoning was simple. Fewer foreign workers, so farms would have to hire Americans, and pay them more.
+
+What do you think happened to the wages?
+
+{{< include _fig_guess.qmd >}}
+
+The policy was not stupid. Fewer workers really can push wages up. That arrow exists.
+
+It just was not the only one. When workers get scarce, a farmer can pay more, or a farmer can buy a machine. Nobody drew the second arrow, so nobody expected it, and it won.
+
+Keep that picture in mind: the arrow you draw, and the one you miss.
+
+## I made the same mistake
+
 The last post ended with an empty island and a promise: next time, filling it with people.
 
-So let's fill it.
+My first idea was the quick way. Decide what Talamar's people look like, column by column. So many children, so many builders, so many born abroad, so many citizens. Each column on its own can be made to look exactly right.
 
-That sounds easy. Pick a number, two million, three million, and spread it over the map. Give each person an age, a place of birth, a job. Nobody could tell me I was wrong. It is my country.
+Try it.
 
-I could have done that in an afternoon. It took me a lot longer, and this post is about why.
+{{< include _fig_maker.qmd >}}
 
-## Why not just make up the numbers?
+Press the first button a few times. Every column is sensible. The people are not. You will meet a child goldsmith. Someone born in Nepal, yet "born here". A garment worker sewing in a factory that closed twenty years ago.
 
-Because these are not just numbers.
+You can patch that with rules. *Goldsmiths must be adults. Nobody arrives before they are born.* But the rules never end, and each one is a little decision that nobody can see. My first version of Talamar's people was a single day, filled to match a list of totals. It looked fine. It had this flaw underneath, and I threw it out.
 
-Every person in a country is a small mosaic of history: choices they made, and choices somebody else made for them. Where their grandparents came from. Which law was in force the year they arrived. Which job was open. And every number has a consequence, however small. One person's wage decides whether their children can join them. The children need a school. The school needs a teacher.
+It took me a long time to see why the quick way cannot work. People are not just numbers. Each one is a mosaic of history and of choices: ones they made, and ones somebody else made for them. And every number has a consequence, however small. One worker's wage decides whether her child can join her. The child needs a school. The school needs a teacher.
 
-From far away, a country looks like a list of separate facts. How many migrants. How many citizens. What people earn. What rent costs. Up close, none of them stands on its own.
+From far away, a country looks like a list of separate facts. Up close, none of them is independent.
 
-Here is what happens if you ignore that. Below are six people, made the quick way: each column drawn on its own, from a perfectly sensible mix. Then six more, made from what causes them.
+## Real countries are like this too
 
-{{< include _fig_columns.qmd >}}
+This is not a quirk of an invented island. Economists have measured it in real ones.
 
-Every column on the left is fine. The rows are nonsense. You can patch them with rules ("goldsmiths must be adults"), but the rules never end, and nobody can see why each one is there.
+In China, the one-child policy and a preference for sons left many more young men than young women. Parents of sons began to save harder, so their son would stand out in a crowded marriage market, and other families felt the pressure too. Shang-Jin Wei and Xiaobo Zhang [estimate](https://www.nber.org/papers/w15093) that this explains about half of the rise in China's household saving rate between 1990 and 2007. Millions of private family worries became a number the whole world economy noticed.
 
-So the question is not *how many* people. It is *what causes what*.
+It runs the other way as well. In the Asian financial crisis of 1997, exchange rates moved very differently from one country to the next. Many Filipino families had someone working abroad, and what that person's pay was worth in pesos now depended on where they happened to be. Dean Yang [followed these families](https://www.nber.org/papers/w12325). Where the money from abroad grew, children stayed in school longer and worked less, and more families started a small business. A currency market on the other side of Asia reached a classroom in the Philippines.
 
-## Nothing in a country stands alone
+Small choices add up to big numbers. Big numbers reach into small lives. A country is both at once.
 
-This is not something I invented for Talamar. Real countries show it all the time, and economists have measured it.
+## Arrows first
 
-**Private choices add up to a national number.** In China, the one-child policy and a preference for sons left many more young men than young women. Parents of sons started saving harder, so that their son would stand out in a crowded marriage market, and other families felt the pressure too. Shang-Jin Wei and Xiaobo Zhang [estimate](https://www.nber.org/papers/w15093) that this explains about half of the rise in China's household saving rate between 1990 and 2007. Millions of family decisions turned into a number the whole world economy noticed.
+So I stopped making people and started drawing arrows: what causes what. A picture of that, with no loops in it, has a name. It is a [directed acyclic graph](https://miguelhernan.org/whatifbook), a DAG. Every arrow is a claim you can look at and argue with, which you cannot do with a table of made-up numbers.
 
-**A national shock reaches one child.** In 1997 the Asian financial crisis moved exchange rates very differently from one country to the next. Many Filipino families had someone working abroad, and what that person's pay was worth in pesos now depended on where they happened to be. Dean Yang [followed these families](https://www.nber.org/papers/w12325). When the migrant's currency gained on the peso, more money came home, children stayed in school longer and worked less, and more families started a small business. A currency market on the other side of Asia reached a schoolroom in the Philippines.
+To test the arrows I used one person. I will call her Joy. She came to Talamar from the Philippines in 2011 and works for a family in Port Lowen, cooking, cleaning and looking after their children. She has a son back home.
 
-Neither chain stops at the border of "the economy" or "the population". The economy shapes families, and families shape the economy.
+If the graph is any good, it should be able to explain one year of Joy's life. Here is the year the oil price fell.
 
-## The arrow everyone drew
+{{< include _fig_build.qmd >}}
 
-Here is the example I like best, because the obvious answer was wrong.
+Joy has never seen an oil well. The oil price still decided whether her son came that year.
 
-From 1942 to 1964 the United States brought in Mexican farm workers, the *braceros*. At the programme's peak, nearly half a million came every year. In 1964 it was shut down, and the reasoning was simple: fewer foreign workers, so farms would have to hire Americans and pay them more.
+That is the line I wanted the graph to draw. Not *Joy is a domestic worker* and, separately, *the oil price fell*. The path between them.
 
-{{< include _fig_chain_bracero.qmd >}}
+## Why Joy?
 
-Fifty years later, Michael Clemens, Ethan Lewis and Hannah Postel [checked](https://www.nber.org/digest/apr17/effects-excluding-low-skill-foreign-workers). In the states that lost the most braceros, wages for American farm workers rose no faster than in states that never had any, and farms did not hire more Americans ([the paper](https://www.aeaweb.org/doi/10.1257/aer.20170765)). Farmers bought machines instead. Tomato picking went mechanical. Crops that had no machine shrank.
+Building this kept raising questions I could not answer without history. Why is there a Filipino domestic worker in Port Lowen at all? Why does a family there hire one? Why is her permit tied to a single employer?
 
-The policy was not stupid. It followed an arrow that really exists. It just missed another one.
+Every answer was an arrow, and most of them were older than Joy.
 
-That is the whole case for drawing the graph. Not one arrow, the one you were thinking of, but all of them, so that the path you forgot is there on the page. A picture of what causes what, with no loops in it, has a name: a [directed acyclic graph](https://miguelhernan.org/whatifbook), or DAG. Every arrow in it is a claim. You can look at each one and argue with it, which you cannot do with a table of made-up numbers.
-
-So before Talamar got a single person, it got arrows. And the arrows came from its history.
-
-## Where the arrows come from
-
-Here is Talamar's past, all of it, on one chart. Tap any row for its story.
+Here is Talamar's past on one chart. Tap any row for its story.
 
 <!-- fig:layers (made by make_people_figures.py) -->
 {{< include _fig_layers.qmd >}}
 
-The first people came by canoe, around 1200: Polynesians, from the same push across the Pacific that reached Hawaii. Then Spain came, and not because anyone was looking for Talamar. The [Manila galleons](https://en.wikipedia.org/wiki/Manila_galleon) sailed home from Asia on the westerly winds, far to the north, and Talamar sits right on that road.
+Look for the Filipinos. They are in almost every chapter. The first ones came about four hundred years ago, as crews on the [Manila galleons](https://en.wikipedia.org/wiki/Manila_galleon). Sailing home from Asia, the galleons climbed far north to catch the westerly winds, and Talamar sits right on that road. Spain made it a supply station, and crews from Manila settled on the coast around Ishvar Wells <!--G-->, next to Spaniards and Mexicans.
 
 <!-- fig:galleons (made by make_people_figures.py) -->
 {{< include _fig_galleons.qmd >}}
 
-Spain made it a supply station. Settlers and crews from both ends of the route, Spaniards and Mexicans, Filipinos and Chinese, married into one Catholic coast around the old town of Ishvar Wells <!--G-->. The Polynesians who survived the galleons' diseases went up into the Kethra valleys and were never conquered. Their highland councils <!--G--> still run those valleys.
+Under American rule, Filipinos came again, freely, as US nationals, to the farms and canneries, until a law in Washington made them foreigners overnight in 1934. After independence in 1965 they came as builders for the gold and oil boom, then as sewers for the factories of the Oruun <!--G--> export zone, and then, as Talamar grew richer, as nurses and domestic workers.
 
-In 1848 Talamar went to the United States with California, and for a century laws written in Washington decided who could come: a gate opened for one people at a time, and later shut. In 1965 the US let Talamar go. The new constitution made everyone then living on the island a citizen.
+So the oldest arrow in Joy's story is four hundred years long. Recruiters in Port Lowen look to Manila because they always have. The routes, the agencies and the cousins already on the island were all laid down long before her.
 
-Then came gold, and oil, and a fenced export zone at Oruun <!--G--> for garments and jewellery. None of it is made up from nothing. Botswana found diamonds a year after independence. The Netherlands found gas and watched its factories suffer, which is where "[Dutch disease](https://www.econlib.org/what-dutch-disease)" comes from. Lesotho built a garment industry on world clothing quotas and [lost much of it](https://africarenewal.un.org/en/magazine/loss-textile-market-costs-african-jobs) when the quotas ended in 2005. Talamar borrows from many places and copies none.
+The permit rules are younger. Since the oil years, flush with money and short of hands, Talamar has given workers short permits tied to one employer. That rule is the box in Joy's graph that stops her finding a better-paid job when her wage stalls.
 
-Read as arrows, that history looks like this:
+None of this history is invented from nothing. Talamar borrows from many places and copies none: Botswana found diamonds a year after independence, the Netherlands found gas and watched its factories suffer (the original "[Dutch disease](https://www.econlib.org/what-dutch-disease)"), and Lesotho built a garment industry on world clothing quotas and [lost much of it](https://africarenewal.un.org/en/magazine/loss-textile-market-costs-african-jobs) when the quotas ended in 2005.
 
-{{< include _fig_chain_history.qmd >}}
+## One year, for everyone
 
-When you arrived decided which gate was open. That decided whether you were on the island in 1965, and so whether you are a citizen. Since then, only years of residence can change that. And only citizens vote. That is the joke in the name, the *Democratic* Republic of Talamar: most people who live there cannot vote.
-
-## The door, as a box in the graph
-
-Around 1980 Talamar closed its door. A new nationality law said citizenship would no longer come from being here. Newcomers could still become citizens on paper, after many years, but work permits were short and tied to one employer, and a break started the clock again. Very few ever reached the end of it.
-
-In the graph, that law is one box with arrows going out of it. And because it is a box, I can ask the question real countries cannot: *what if it had never passed?*
-
-That is the question from [Potential Outcomes](../potential_outcomes/index.qmd). Every person in Talamar has two lives in that sense, one under the law and one without it, and in a real country we only ever see one of them. In Talamar I can run both. The graph tells me which things are even allowed to change: only what lies downstream of the law. Everything else must come out the same.
-
-::: {.callout-note .planted appearance="simple" icon=false}
-## Planted
-How many years must someone live in Talamar before they count? And who gets to answer that question?
-:::
-
-## One year of Talamar
-
-Talamar's model runs one year at a time, from 1965 to today. Here is one year, in ten boxes.
+Joy is one person. The model has to do her year for everyone, every year from 1965 to today. Here it is, in ten boxes.
 
 {{< include _fig_year.qmd >}}
 
-The economy is on one side, the people on the other. Each year the economy makes jobs, pay and prices. The people are born, find work, form families, spend and save. What one side does reaches the other the next year: the dashed arrows.
+The economy is on one side, the people on the other. Each year the economy makes jobs, pay and prices. People are born, find work, form families, spend and save. What one side does reaches the other the next year: the dashed arrows.
 
-Why the delay? Because a graph like this is not allowed loops. Pay depends on spending and spending depends on pay, so inside one year one of them has to go first, or neither can. Real economies respond faster than a year, but a yearly model has to pick an order. So every loop in Talamar closes *between* years, never inside one. That rule is what keeps the graph a DAG, and it is tested in code: if anyone adds an arrow that makes a loop, the test fails.
+Why the delay? Because a DAG is not allowed loops. Pay depends on spending, and spending depends on pay, so inside one year one of them has to go first, or neither can. Real economies react faster than that, but a yearly model has to choose an order. So every loop in Talamar closes *between* years, never inside one. A test in the code checks it: if anyone adds an arrow that makes a loop, the test fails.
 
-Here is what a shock looks like when it moves through this. In 1986 the world oil price fell from about $30 a barrel to about $10 in a few months.
+## Now you pull a thread
 
-{{< include _fig_chain_oil.qmd >}}
-
-The state lives on oil, so it cancelled projects, and the builders lost their contracts. You would expect them to leave. The Koreans mostly did, because wages at home were rising fast. The Filipinos mostly did not: they owed money to the recruiters who had brought them, and there was less work at home. So they stayed, on lower pay. They sent less money home. They shared rooms instead of renting flats, so rents fell. Fewer could afford to bring a wife or children. The next year, the shops felt it.
-
-One price, set on the other side of the world, ends up in a family's decision in Manila and a half-empty building in Port Lowen.
-
-## The whole thing
-
-Now the full graph. I promise not to explain it box by box.
+Here is the whole graph. I will not explain it box by box.
 
 {{< include _fig_explorer.qmd >}}
 
-That is why it took so long.
+That is why it took so long. Every one of those boxes is a question: what causes it, and what does it cause? Most took a few minutes. Some took days. Some I got wrong and redrew.
 
-Each of those boxes is a question I had to answer: what causes it, and what does it cause? Most took a few minutes. Some took days, and some I got wrong and redrew. The first version of Talamar's population was a single snapshot fitted to totals, the quick way. I threw it out and started again.
+Try the buttons.
 
-Try the buttons. Start from the oil price and watch it spread through the economy, then cross to the people the year after. Start from the 1980 law and see how little it touches within one year: citizenship, the vote and the share of nationals, nothing else. Its real weight comes through the years, carried by the people themselves. Start from one family's decision and watch it reach rents, shops and the state's revenue.
+**Oil price falls** spreads through the economy first and crosses to the people the year after: Joy's year, for everyone.
 
-The graph is a working draft. When the model changes, this figure is redrawn from the model's own file, so what you see here is what the model actually uses.
+**A worker brings her family** goes the other way. One household's decision reaches rents, the shops and the state's revenue.
+
+**Permit fees change** is a "what if". Suppose Talamar had set the fee for a worker's child lower. In the real world nobody ever gets to see the version of events that did not happen; that was the whole puzzle of [Potential Outcomes](../potential_outcomes/index.qmd). Here I can run both. The graph tells me exactly which things are allowed to differ: only what lies downstream of the fee. Everything else must come out the same.
+
+That is the braceros again, from the other side. With every arrow drawn, the one you would have missed is already on the page.
+
+The graph is a working draft. When the model changes, this figure is redrawn from the model's own file, so what you see is what the model actually uses.
 
 ## Next
 
@@ -141,6 +132,4 @@ There are still no numbers in this post, on purpose. The arrows say what *can* a
 
 <!-- TODO (Madhu): the Potential Outcomes post promised to "finally talk about the person who first drew me into the world of causality". A short paragraph here, in your words, would pay that off. -->
 
-Next time: the numbers. Talamar's people, year by year.
-
-Before then, a question for you. Think of one number you know about your own country: its population, the share of people born abroad, the unemployment rate. What would you have to draw before you could explain it?
+Before then, a question for you. Think of one number about your own country that you know by heart: its population, the share of people born abroad, the unemployment rate. What would you have to draw before you could explain it?
