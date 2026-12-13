@@ -1,0 +1,24 @@
+```{=html}
+<figure class="viz gs" id="gs-bracero">
+<p class="gs-q">Wages for American farm workers in the states that lost the most braceros, 1964 to 1970:</p>
+<div class="gs-opts" role="group" aria-label="Your guess"><button type="button" class="gs-opt" data-o="a">They rose sharply</button><button type="button" class="gs-opt" data-o="b">They rose a little faster than elsewhere</button><button type="button" class="gs-opt" data-o="c">They rose no faster than in states that never had braceros</button></div>
+<div class="gs-reveal" hidden>
+<p class="gs-verdict"></p>
+<p>Fifty years later, Michael Clemens, Ethan Lewis and Hannah Postel <a href="https://www.nber.org/digest/apr17/effects-excluding-low-skill-foreign-workers">checked</a>. Wages rose no faster than in states that never had braceros, and farms did not hire more Americans. Farmers bought machines instead. Tomato picking went mechanical; crops with no machine shrank (<a href="https://www.aeaweb.org/doi/10.1257/aer.20170765">the paper</a>).</p>
+<div class="ch-row"><span class="ch-box ch-dial">Braceros sent home</span><span class="ch-arrow" aria-hidden="true">→</span><span class="ch-box">fewer farm workers</span><span class="ch-arrow" aria-hidden="true">→</span><span class="ch-box ch-wrong">higher wages for Americans</span></div>
+<div class="ch-row ch-branch"><span class="ch-box">fewer farm workers</span><span class="ch-arrow" aria-hidden="true">→</span><span class="ch-box ch-miss">farmers buy machines</span><span class="ch-arrow" aria-hidden="true">→</span><span class="ch-box ch-out">machines pick the tomatoes; crops with no machine shrink</span></div>
+</div>
+<figcaption>Make a guess first. Top row: the arrow everyone drew. Bottom row: the one they missed.</figcaption>
+</figure>
+<script>
+(function () {
+  const f = document.getElementById("gs-bracero"); if (!f) return;
+  const r = f.querySelector(".gs-reveal"), v = f.querySelector(".gs-verdict");
+  f.querySelectorAll(".gs-opt").forEach(b => b.addEventListener("click", () => {
+    f.querySelectorAll(".gs-opt").forEach(x => { x.classList.toggle("on", x === b); x.classList.toggle("right", x.dataset.o === "c"); });
+    v.textContent = b.dataset.o === "c" ? "You are right. The people who wrote the policy expected the opposite." : "That is what the policy expected. It did not happen.";
+    r.hidden = false;
+  }));
+})();
+</script>
+```

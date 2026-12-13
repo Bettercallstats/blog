@@ -1,0 +1,141 @@
+```{=html}
+<figure class="viz dg dg-static">
+<div class="dg-wrap"><svg class="dg-svg dg-year" role="img" aria-label="The map of one year. Given conditions and policy dials feed the economy (production and the budget, jobs and pay, prices and rents) and the people (life events, work, families, household budgets). Jobs, pay and prices reach the people the next year; spending reaches the economy the next year. Everything is carried to the next year, and produces what we see."
+ viewBox="0.00 0.00 539.00 527.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 523)">
+<g id="clust1" class="cluster">
+<polygon points="318.5,-226.5 318.5,-458.5 466.5,-458.5 466.5,-226.5 318.5,-226.5"/>
+<text text-anchor="middle" x="392.5" y="-444.1" font-weight="bold">THE ECONOMY</text>
+</g>
+<g id="clust2" class="cluster">
+<polygon points="138.5,-144 138.5,-464 310.5,-464 310.5,-144 138.5,-144"/>
+<text text-anchor="middle" x="224.5" y="-449.6" font-weight="bold">THE PEOPLE</text>
+</g>
+<g id="node1" class="node dg&#45;given">
+<path d="M456.5,-519C456.5,-519 284.5,-519 284.5,-519 278.5,-519 272.5,-513 272.5,-507 272.5,-507 272.5,-484 272.5,-484 272.5,-478 278.5,-472 284.5,-472 284.5,-472 456.5,-472 456.5,-472 462.5,-472 468.5,-478 468.5,-484 468.5,-484 468.5,-507 468.5,-507 468.5,-513 462.5,-519 456.5,-519"/>
+<text text-anchor="middle" x="370.5" y="-505.4">Given each year</text>
+<text text-anchor="middle" x="370.5" y="-492.4">world prices, home countries,</text>
+<text text-anchor="middle" x="370.5" y="-479.4">weather and the ocean</text>
+</g>
+<g id="node3" class="node dg&#45;core">
+<path d="M444,-426.5C444,-426.5 341,-426.5 341,-426.5 335,-426.5 329,-420.5 329,-414.5 329,-414.5 329,-402.5 329,-402.5 329,-396.5 335,-390.5 341,-390.5 341,-390.5 444,-390.5 444,-390.5 450,-390.5 456,-396.5 456,-402.5 456,-402.5 456,-414.5 456,-414.5 456,-420.5 450,-426.5 444,-426.5"/>
+<text text-anchor="middle" x="392.5" y="-411.9">Production and</text>
+<text text-anchor="middle" x="392.5" y="-398.9">the state&#39;s budget</text>
+</g>
+<g id="edge1" class="edge">
+<path d="M376.4,-471.72C379.52,-459.66 383.34,-444.88 386.48,-432.75"/>
+<polygon points="388.58,-433.01 388.05,-426.68 384.52,-431.96 388.58,-433.01"/>
+</g>
+<g id="node6" class="node dg&#45;core">
+<path d="M288,-432C288,-432 161,-432 161,-432 155,-432 149,-426 149,-420 149,-420 149,-397 149,-397 149,-391 155,-385 161,-385 161,-385 288,-385 288,-385 294,-385 300,-391 300,-397 300,-397 300,-420 300,-420 300,-426 294,-432 288,-432"/>
+<text text-anchor="middle" x="224.5" y="-418.4">Life events</text>
+<text text-anchor="middle" x="224.5" y="-405.4">deaths, births, unions,</text>
+<text text-anchor="middle" x="224.5" y="-392.4">citizenship, school</text>
+</g>
+<g id="edge2" class="edge">
+<path d="M327.71,-471.95C322.89,-469.31 318.08,-466.62 313.5,-464 297.82,-455.01 280.85,-444.76 265.97,-435.58"/>
+<polygon points="266.8,-433.62 260.59,-432.26 264.59,-437.2 266.8,-433.62"/>
+</g>
+<g id="node2" class="node dg&#45;dial">
+<path d="M217,-519C217,-519 12,-519 12,-519 6,-519 0,-513 0,-507 0,-507 0,-484 0,-484 0,-478 6,-472 12,-472 12,-472 217,-472 217,-472 223,-472 229,-478 229,-484 229,-484 229,-507 229,-507 229,-513 223,-519 217,-519"/>
+<text text-anchor="middle" x="114.5" y="-505.4">Policy dials</text>
+<text text-anchor="middle" x="114.5" y="-492.4">laws, permits, pay scales,</text>
+<text text-anchor="middle" x="114.5" y="-479.4">the exchange rate, the budget rule</text>
+</g>
+<g id="edge3" class="edge">
+<path d="M229.25,-476.88C240.15,-475.23 251.03,-473.58 261.5,-472 285.49,-468.39 292.98,-473.03 315.5,-464 335.17,-456.11 354.62,-442.28 369.05,-430.52"/>
+<polygon points="370.47,-432.07 373.75,-426.63 367.79,-428.84 370.47,-432.07"/>
+</g>
+<g id="node7" class="node dg&#45;core">
+<path d="M282.5,-355C282.5,-355 166.5,-355 166.5,-355 160.5,-355 154.5,-349 154.5,-343 154.5,-343 154.5,-320 154.5,-320 154.5,-314 160.5,-308 166.5,-308 166.5,-308 282.5,-308 282.5,-308 288.5,-308 294.5,-314 294.5,-320 294.5,-320 294.5,-343 294.5,-343 294.5,-349 288.5,-355 282.5,-355"/>
+<text text-anchor="middle" x="224.5" y="-341.4">Work</text>
+<text text-anchor="middle" x="224.5" y="-328.4">jobs ended, recruits,</text>
+<text text-anchor="middle" x="224.5" y="-315.4">who does which job</text>
+</g>
+<g id="edge4" class="edge">
+<path d="M114.41,-471.87C115.39,-448.16 120.09,-410.83 138.5,-385 145.92,-374.59 156.1,-365.85 166.87,-358.67"/>
+<polygon points="168.27,-360.27 172.2,-355.27 166.01,-356.73 168.27,-360.27"/>
+</g>
+<g id="node8" class="node dg&#45;core">
+<path d="M288.5,-278C288.5,-278 160.5,-278 160.5,-278 154.5,-278 148.5,-272 148.5,-266 148.5,-266 148.5,-243 148.5,-243 148.5,-237 154.5,-231 160.5,-231 160.5,-231 288.5,-231 288.5,-231 294.5,-231 300.5,-237 300.5,-243 300.5,-243 300.5,-266 300.5,-266 300.5,-272 294.5,-278 288.5,-278"/>
+<text text-anchor="middle" x="224.5" y="-264.4">Families</text>
+<text text-anchor="middle" x="224.5" y="-251.4">who leaves, who joins,</text>
+<text text-anchor="middle" x="224.5" y="-238.4">households, housing</text>
+</g>
+<g id="edge5" class="edge">
+<path d="M110.38,-471.9C110.02,-469.24 109.71,-466.57 109.5,-464 103.74,-393.27 97.47,-362.01 143.5,-308 152.17,-297.82 163.31,-288.89 174.52,-281.42"/>
+<polygon points="175.78,-283.11 179.68,-278.08 173.5,-279.58 175.78,-283.11"/>
+</g>
+<g id="node4" class="node dg&#45;core">
+<path d="M436,-349.5C436,-349.5 365,-349.5 365,-349.5 359,-349.5 353,-343.5 353,-337.5 353,-337.5 353,-325.5 353,-325.5 353,-319.5 359,-313.5 365,-313.5 365,-313.5 436,-313.5 436,-313.5 442,-313.5 448,-319.5 448,-325.5 448,-325.5 448,-337.5 448,-337.5 448,-343.5 442,-349.5 436,-349.5"/>
+<text text-anchor="middle" x="400.5" y="-328.4">Jobs and pay</text>
+</g>
+<g id="edge8" class="edge">
+<path d="M401.36,-390.48C403.81,-380.2 405.44,-366.95 405.72,-355.71"/>
+<polygon points="407.82,-355.72 405.73,-349.71 403.62,-355.71 407.82,-355.72"/>
+</g>
+<g id="node5" class="node dg&#45;core">
+<path d="M430.5,-272.5C430.5,-272.5 340.5,-272.5 340.5,-272.5 334.5,-272.5 328.5,-266.5 328.5,-260.5 328.5,-260.5 328.5,-248.5 328.5,-248.5 328.5,-242.5 334.5,-236.5 340.5,-236.5 340.5,-236.5 430.5,-236.5 430.5,-236.5 436.5,-236.5 442.5,-242.5 442.5,-248.5 442.5,-248.5 442.5,-260.5 442.5,-260.5 442.5,-266.5 436.5,-272.5 430.5,-272.5"/>
+<text text-anchor="middle" x="385.5" y="-251.4">Prices and rents</text>
+</g>
+<g id="edge9" class="edge">
+<path d="M369.65,-390.43C359.26,-381.23 348.06,-368.91 342.5,-355 334.74,-335.61 335.47,-327.67 342.5,-308 346.51,-296.77 354.08,-286.21 361.76,-277.54"/>
+<polygon points="363.49,-278.77 366.01,-272.94 360.4,-275.92 363.49,-278.77"/>
+</g>
+<g id="edge13" class="edge dg&#45;hand">
+<path d="M352.94,-331.5C335.63,-331.5 318.32,-331.5 301,-331.5"/>
+<polygon points="300.63,-329.4 294.62,-331.5 300.62,-333.6 300.63,-329.4"/>
+<text text-anchor="middle" x="323.73" y="-320.3"> next year </text>
+</g>
+<g id="node11" class="node dg&#45;out">
+<path d="M519,-47C519,-47 304,-47 304,-47 298,-47 292,-41 292,-35 292,-35 292,-12 292,-12 292,-6 298,0 304,0 304,0 519,0 519,0 525,0 531,-6 531,-12 531,-12 531,-35 531,-35 531,-41 525,-47 519,-47"/>
+<text text-anchor="middle" x="411.5" y="-33.4">What we see</text>
+<text text-anchor="middle" x="411.5" y="-20.4">population, who may vote, crowding,</text>
+<text text-anchor="middle" x="411.5" y="-7.4">real income, GDP, prices</text>
+</g>
+<g id="edge14" class="edge dg&#45;hand">
+<path d="M328.46,-254.5C321.2,-254.5 313.95,-254.5 306.69,-254.5"/>
+<polygon points="306.6,-252.4 300.6,-254.5 306.6,-256.6 306.6,-252.4"/>
+</g>
+<g id="node10" class="node dg&#45;stock">
+<path d="M430.5,-124C430.5,-124 262.5,-124 262.5,-124 256.5,-124 250.5,-118 250.5,-112 250.5,-112 250.5,-89 250.5,-89 250.5,-83 256.5,-77 262.5,-77 262.5,-77 430.5,-77 430.5,-77 436.5,-77 442.5,-83 442.5,-89 442.5,-89 442.5,-112 442.5,-112 442.5,-118 436.5,-124 430.5,-124"/>
+<text text-anchor="middle" x="346.5" y="-110.4">Carried to next year</text>
+<text text-anchor="middle" x="346.5" y="-97.4">people, households, housing,</text>
+<text text-anchor="middle" x="346.5" y="-84.4">capital, reserves, the fund</text>
+</g>
+<g id="edge10" class="edge">
+<path d="M224.5,-385C224.5,-377.65 224.5,-369.38 224.5,-361.62"/>
+<polygon points="226.6,-361.25 224.5,-355.25 222.4,-361.25 226.6,-361.25"/>
+</g>
+<g id="edge11" class="edge">
+<path d="M224.5,-308C224.5,-300.65 224.5,-292.38 224.5,-284.62"/>
+<polygon points="226.6,-284.25 224.5,-278.25 222.4,-284.25 226.6,-284.25"/>
+</g>
+<g id="node9" class="node dg&#45;core">
+<path d="M283,-201C283,-201 174,-201 174,-201 168,-201 162,-195 162,-189 162,-189 162,-166 162,-166 162,-160 168,-154 174,-154 174,-154 283,-154 283,-154 289,-154 295,-160 295,-166 295,-166 295,-189 295,-189 295,-195 289,-201 283,-201"/>
+<text text-anchor="middle" x="228.5" y="-187.4">Household budgets</text>
+<text text-anchor="middle" x="228.5" y="-174.4">spending, saving,</text>
+<text text-anchor="middle" x="228.5" y="-161.4">money sent home</text>
+</g>
+<g id="edge12" class="edge">
+<path d="M225.7,-231C226.09,-223.65 226.53,-215.38 226.95,-207.62"/>
+<polygon points="229.06,-207.35 227.29,-201.25 224.87,-207.13 229.06,-207.35"/>
+</g>
+<g id="edge15" class="edge dg&#45;hand">
+<path d="M295.02,-183.97C353.7,-190.29 432.99,-202.98 453.5,-226.5 460.69,-234.75 469.12,-335.24 459.5,-355 453.16,-368.02 441.86,-378.77 430.32,-387.07"/>
+<polygon points="429.12,-385.34 425.37,-390.48 431.5,-388.8 429.12,-385.34"/>
+</g>
+<g id="edge16" class="edge">
+<path d="M263.9,-154C276.97,-145.69 291.88,-136.21 305.41,-127.62"/>
+<polygon points="306.78,-129.24 310.71,-124.25 304.52,-125.69 306.78,-129.24"/>
+</g>
+<g id="edge18" class="edge">
+<path d="M366,-77C372.75,-69.21 380.4,-60.38 387.47,-52.23"/>
+<polygon points="389.44,-53.16 391.79,-47.25 386.27,-50.4 389.44,-53.16"/>
+</g>
+</g>
+</svg>
+</div>
+<figcaption>One year of Talamar, in ten boxes. Solid arrows act within the year. Dashed arrows cross between the economy and the people, and arrive the next year.</figcaption>
+</figure>
+```
